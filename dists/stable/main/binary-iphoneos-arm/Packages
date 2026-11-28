@@ -223,6 +223,21 @@ SHA512: 0aa2761e11fb77dd4f80206a94332948f70a4c4b54b1a9fb42c4ba69501ed7fe39f1aae4
 Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.4: tweak giam do tre khung hinh — pacing ap lai giua phien (doi Cai dat co hieu luc ngay) + BGRA truc tiep (bo swap R/B, NEON du phong) + wake-pipe + select 5ms thay usleep 10ms + dirty-region upload tung vung + CADisplayLink watchdog; tran trung thuc ~5-8ms/khung tren A5, khong lam game muot hon neu nut that la cho server/Java chay; giu chan doan 1.2.3 (cho=/sockN=/caller notifyDestroyed) + sua quet .jar iOS 12+ cua 1.2.2 + sua ket load map + buffered socket 8 KiB + counter H2 + cong tac JIT cua 1.2.1 + do pha evt/vm/copy/hien + loi decoded=1 + breakdown RAM).
 Name: Turbo J2ME
 
+Package: com.bun.phonemetest
+Architecture: iphoneos-arm
+Version: 1.2.5
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.phonemetest_1.2.5_iphoneos-arm.deb
+Size: 7357164
+MD5sum: fa5754c92526b2a94be7ac8ec224c05f
+SHA1: d51d4e26f5d652b67df5d29823b46b629df7e083
+SHA256: 733ec741a30f9635d8546ede9cf830bb821275b5370f0ceb2a76222677eba2dd
+SHA512: 55a2ed22d26552d4a7eb1808be77ba138e5f1855c0ecc7be8b1f40585ec6229c7392e2193fb23fe0ee4601ada68a6e54fac35cb09a4dc202c222f5ef56bd6c7e
+Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.5: ART-AOT + code cache ben — bien dich truoc method nong, luu ma may ARMv7 vao file .aot theo game/jar, lan mo game sau nap cache chay luon thay vi bien dich lai (QEMU: DragonBoy compile -54%, deopt -52%; AvatarQ compile -49%); blacklist method hay deopt; cache vo hieu khi jar doi, hong thi fallback interpreter khong crash; AOT chi cuu che do cham do CHAY, khong sua cho mang; giu tweak present 1.2.4 (pacing ap lai giua phien + BGRA + wake-pipe + dirty-region + watchdog) + chan doan 1.2.3 (cho=/sockN=/caller notifyDestroyed) + sua quet .jar iOS 12+ cua 1.2.2 + sua ket load map + buffered socket 8 KiB + counter H2 + cong tac JIT cua 1.2.1 + do pha evt/vm/copy/hien + loi decoded=1 + breakdown RAM).
+Name: Turbo J2ME
+
 Package: com.bun.tubepro
 Architecture: iphoneos-arm
 Version: 1.17.21
