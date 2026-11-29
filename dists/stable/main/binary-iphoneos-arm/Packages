@@ -268,6 +268,21 @@ SHA512: b9d59a87f57c8598f843a1bd6a4c12dc6bd2a0d8f86610e46e7a7e8c7ea969726f2702f3
 Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien — phan biet buffer den vs present hong, chan doan vu man den 1.2.6) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
 Name: Turbo J2ME
 
+Package: com.bun.phonemetest
+Architecture: iphoneos-arm
+Version: 1.2.8
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.phonemetest_1.2.8_iphoneos-arm.deb
+Size: 7455712
+MD5sum: 0241d708d49d0bc952bbb1872af24109
+SHA1: 47c342e2a000d01e88742079a0ff0ca359ac4d71
+SHA256: 414f27720c520e98c9777a1fa17eac900d66e1f164db3b10189a166791788894
+SHA512: 68d45b0c5312951b5838e088daed8692efbd63d1dca16bb077e0491ddae0f518f0820a70ded34e41666f3ecb1b6aed1ff2fc6c1017a197866b1a5e2038a2051d
+Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.8: sua man den mini 2 — BGRA TexSubImage2D bi tu choi 0x0502 (LOG-128), presentFrame roi thich ung ve RGBA + swap khi upload BGRA loi (1 lan/phien app, sticky qua cac game); 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
+Name: Turbo J2ME
+
 Package: com.bun.tubepro
 Architecture: iphoneos-arm
 Version: 1.17.21
