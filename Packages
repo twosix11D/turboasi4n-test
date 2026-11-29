@@ -1,3 +1,33 @@
+Package: com.bun.phonemetest
+Architecture: iphoneos-arm
+Version: 1.2.10
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.phonemetest_1.2.10_iphoneos-arm.deb
+Size: 7479860
+MD5sum: e7a01d55de268a37431fbc094b8e178e
+SHA1: bb068d055e3973b7e47a0a18649af2dc0fca5ba0
+SHA256: 9d7159f2049c3733e5067e7c6a5aeadb80515dc3924d22f45107fb2e586baf30
+SHA512: 5835e659dc12aed18c65f76fca2b8fd9efe437d1573c1abdf2d7fd1eed8fcf32724696c9669b303475fb2ce4d76ba59b123559c005035b3b20d426096192bcc6
+Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.10: sua mang game — dem ghi + gop write (A1), SO_RCVBUF/SO_SNDBUF 64KB + dem doc 32KB (A2), keepalive 60s (A5), cache String.hashCode (P5), [SAMPLE] 256 byte, [SCENE] bo cua so dau sau khi ve foreground; 1.2.9: chan doan chuyen sau len log — sampler 100 Hz top 10/5s ([SAMPLE], doan theo [SCENE] khi FPS tut manh — vao map), thao tac chan hien tai tung thread (blk= + [BLOCKED]), P95/P99 + 1% Low FPS, ten thread trong dong thread failed, truong arch trong format AOT v2 (v1 van nap duoc); 1.2.8: sua man den mini 2 — BGRA TexSubImage2D bi tu choi 0x0502 (LOG-128), presentFrame roi thich ung ve RGBA + swap khi upload BGRA loi (1 lan/phien app, sticky qua cac game); 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
+Name: Turbo J2ME
+
+Package: com.bun.phonemetest
+Architecture: iphoneos-arm
+Version: 1.2.9
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.phonemetest_1.2.9_iphoneos-arm.deb
+Size: 7473046
+MD5sum: dc4299a94d85438cc11d9feb64e63a91
+SHA1: d99be4f135e374bd4a4d5f06538a9439e580ddf2
+SHA256: 22b076c46284a276dd946d5305c8ad1241fe625c782f3c7277ab34fd45de8ae4
+SHA512: dcee2bf503f6db7b5b348c562c87b9b795adca6aff60bd5e3cf1811ca8fff3ea2f245aaebe3eeed62cf1cb4528bb4a3c64c342b2366e2da16d1c7896d399479a
+Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.9: chan doan chuyen sau len log — sampler 100 Hz top 10/5s ([SAMPLE], doan theo [SCENE] khi FPS tut manh — vao map), thao tac chan hien tai tung thread (blk= + [BLOCKED]), P95/P99 + 1% Low FPS, ten thread trong dong thread failed, truong arch trong format AOT v2 (v1 van nap duoc); 1.2.8: sua man den mini 2 — BGRA TexSubImage2D bi tu choi 0x0502 (LOG-128), presentFrame roi thich ung ve RGBA + swap khi upload BGRA loi (1 lan/phien app, sticky qua cac game); 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
+Name: Turbo J2ME
+
 Package: com.bun.tubepro
 Architecture: iphoneos-arm
 Version: 1.17.22
@@ -10,6 +40,23 @@ SHA1: dddca88ae1b815d85e987b8b66a7d7e59a69af88
 SHA256: 3abf8e24fc789d3608f305b55e35e5bcdecce425d453599d88a7acdbc909f0f6
 SHA512: 51e1940be6ab8563b66452fbb85e168016fe376e901b28dd46392ffd96196e56815d0c1e0cf866e47c71847e684d0fdd024e2b8578b7fda6c32a078bfe8f3409
 Description: YouTube cho iPhone/iPad cu (iOS 5 tro len) — xem 1080p, mini player, PiP, phat nen, hen gio tat, 10 ngon ngu. 1.17.22: Dang nhap Google (token Keychain + file 0600, scope that, refresh 30s + xoa token chet) + dong bo playlist (FEplaylist_aggregation) + A5 sieu muot (insertRows, disk cache thumb, offload JSON) + log GitHub (phan loai 403).
+Name: TurboTV
+Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
+SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
+Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
+
+Package: com.bun.tubepro
+Architecture: iphoneos-arm
+Version: 1.17.23
+Maintainer: Bun
+Installed-Size: 5516
+Filename: debs/com.bun.tubepro_1.17.23_iphoneos-arm.deb
+Size: 3744038
+MD5sum: 19a7e3fe1b46d45dde2cb3e0fc521343
+SHA1: 072449293972cec2578bac05813c0209895b9b4d
+SHA256: fcc57a841a01b82e0b90584b4aaac9a8fd99199d25a2cb023820fc3e1d500612
+SHA512: c5929205b78f4331f791dcf29db4ddf313a1565990bd62772142bfbfcb3f48cdde15646132ff26a624c7f032d179d0fabb48e66d679f43a18f8c8987de716179
+Description: YouTube cho iPhone/iPad cu (iOS 5 tro len) — xem 1080p, mini player, PiP, phat nen, hen gio tat, 10 ngon ngu. 1.17.23: Sua dang nhap Google (fallback scope cu ca khi Google tra 403 restricted_client, hien ro ly do loi, poll dung ngay khi bi tu choi quyen).
 Name: TurboTV
 Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
 SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
