@@ -145,3 +145,20 @@ Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
 SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
 Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
 
+Package: com.bun.tubepro
+Architecture: iphoneos-arm
+Version: 1.17.28
+Maintainer: Bun
+Installed-Size: 5776
+Filename: debs/com.bun.tubepro_1.17.28_iphoneos-arm.deb
+Size: 3858948
+MD5sum: 4c97a45ccfad073ea672cc94b5aaed3c
+SHA1: d1c40facfe3cc2896f8233eb00c0c948bef6d98a
+SHA256: 30dd2400bd817cef3d9e535f67293e7673bef1d3d25c31224b5d8af3386958b7
+SHA512: 287ff3c7813555c79e2426bec07f5faf50f00e4b38224692eabb1d9b747c606d0904ed89be362256447fc40f1677b6d8bd1e250d7de4cc09706e96f00aa9a07a
+Description: YouTube cho iPhone/iPad cu (iOS 5 tro len) — xem 1080p, mini player, PiP, phat nen, hen gio tat, 10 ngon ngu. 1.17.27: Lượt phát đã đăng nhập lấy mã xác thực từ server riêng trước khi gọi /player (cache 30 phút); không lấy được mã vẫn phát như cũ. 1.17.28: Trả lại tab Shorts vào tab bar (vị trí 2, sau Trang chủ); chuông/avatar/đăng nhập/drawer theo vị trí tab mới.
+Name: TurboTV
+Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
+SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
+Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
+
