@@ -1,3 +1,18 @@
+Package: com.bun.jitprobe
+Architecture: iphoneos-arm
+Version: 1.0
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 7.0)
+Filename: debs/com.bun.jitprobe_1.0_iphoneos-arm.deb
+Size: 255028
+MD5sum: dd9bfd70d74465c4b5b49602de168eed
+SHA1: 344f525189f77af5db636cb30c2dc78d9c10c4a5
+SHA256: 6fd40fffe5d0e79d946bc59f4e18032fd11e27c6f0ee0e01b217a523c5888df3
+SHA512: a555ff249e46e6fee2b5d4b6c6f6071b998bc3235970790c10548989cd44e3e97651ba76a19b35e09918cbfaab4338258186c5e811617104075140e9362dcaf3
+Description: App probe M0 — kiem tra may arm64 jailbreak co lay duoc bo nho thuc thi (JIT) khong. Gom 2 app: JIT Probe (ky tran, ldid -S) va JIT Probe Ent (ky kem entitlement dynamic-codesigning + get-task-allow + platform-application). Mo app la tu chay probe, ghi log vao Documents/jitprobe-log.txt + hien len man hinh. Chi dung de quyet dinh GO/NO-GO du an JIT AArch64, khong phai app choi game.
+Name: JIT Probe
+
 Package: com.bun.phonemetest
 Architecture: iphoneos-arm
 Version: 1.2.10
