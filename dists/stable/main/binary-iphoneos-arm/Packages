@@ -238,6 +238,21 @@ SHA512: 55a2ed22d26552d4a7eb1808be77ba138e5f1855c0ecc7be8b1f40585ec6229c7392e219
 Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.5: ART-AOT + code cache ben — bien dich truoc method nong, luu ma may ARMv7 vao file .aot theo game/jar, lan mo game sau nap cache chay luon thay vi bien dich lai (QEMU: DragonBoy compile -54%, deopt -52%; AvatarQ compile -49%); blacklist method hay deopt; cache vo hieu khi jar doi, hong thi fallback interpreter khong crash; AOT chi cuu che do cham do CHAY, khong sua cho mang; giu tweak present 1.2.4 (pacing ap lai giua phien + BGRA + wake-pipe + dirty-region + watchdog) + chan doan 1.2.3 (cho=/sockN=/caller notifyDestroyed) + sua quet .jar iOS 12+ cua 1.2.2 + sua ket load map + buffered socket 8 KiB + counter H2 + cong tac JIT cua 1.2.1 + do pha evt/vm/copy/hien + loi decoded=1 + breakdown RAM).
 Name: Turbo J2ME
 
+Package: com.bun.phonemetest
+Architecture: iphoneos-arm
+Version: 1.2.6
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.phonemetest_1.2.6_iphoneos-arm.deb
+Size: 7388834
+MD5sum: d440d99f62a7b6596c74abc0e609a648
+SHA1: 72f10f9dd54749634e3c9a1c84f1dd6bd5f48d2a
+SHA256: 322f370ae82e184228043cd87e74b663c5524743ba5f5dd182177dd6b36c22e9
+SHA512: b3c820eb513f7ae47b2a731f38b70faba6f97c2772927f0e879e5fa16ca9b69d1851694af07abfb3f49ae0931ac1cd7ed25f77acce93d48dd86144463f2d5e1f
+Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.6: AOT nang cap — cong tac AOT trong Cai dat + hien trang thai cache o sanh + an giu xoa du lieu game (chi .aot+.hot, giu .jar+RMS) + sua tut cache o flush (merge record da nap + luu executions) + flush cache khi app xuong nen + do thoi gian load cache tung pha + chan doan pha nap/tach cho= theo loai cho/log top method deopt (de bat vu ket load map + dung hinh ~10s luc mo); cache vo hieu khi jar doi, hong thi fallback interpreter khong crash; AOT chi cuu che do cham do CHAY, khong sua cho mang; giu tweak present 1.2.4 (pacing ap lai giua phien + BGRA + wake-pipe + dirty-region + watchdog) + chan doan 1.2.3 (cho=/sockN=/caller notifyDestroyed) + sua quet .jar iOS 12+ cua 1.2.2 + sua ket load map + buffered socket 8 KiB + counter H2 + cong tac JIT cua 1.2.1 + do pha evt/vm/copy/hien + loi decoded=1 + breakdown RAM).
+Name: Turbo J2ME
+
 Package: com.bun.tubepro
 Architecture: iphoneos-arm
 Version: 1.17.21
