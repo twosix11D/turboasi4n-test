@@ -358,3 +358,17 @@ SHA512: 932b38072297c7f31abe30f203cc7148d0a2be312a061f45d8be35970bb8dd8319c992dc
 Description: Trình duyệt web cho iPhone/iPad cũ (iOS 6 trở lên) — tab, dấu trang, lịch sử, tìm kiếm, chặn quảng cáo/tracker, đổi tác nhân di động/máy tính, tìm trong trang, chế độ đọc/tối, cỡ chữ, riêng tư, tải file, chia sẻ. Tự ghi log vào turbobrowser-log.txt và tự gửi lên GitHub khi xuống nền, thoát app, hoặc bấm "Gửi log ngay" trong Cài đặt. Khi máy đã cài Web Port qua Cydia và bật cho TurboBrowser trong Cài đặt > lululab, app lướt web hiện đại bằng engine mới; chưa bật thì vẫn lướt bằng engine có sẵn của máy. Bản 1.3 tải web nhanh hơn (chặn quảng cáo tra cứu nhanh, chỉ làm việc nặng khi trang tải xong hẳn, JS sửa ảnh gộp 1 lần chạy, chẩn đoán tốc độ tải trong log) và giao diện kiểu Cốc Cốc (trang bắt đầu nền ảnh thay được + lưới lối tắt + mục Khám phá tin Việt, menu Công cụ có Thẻ mới/ẩn danh, Dịch, toàn màn hình, lưu trang offline, lưu PDF).
 Name: TurboBrowser
 
+Package: com.bun.turbostore
+Architecture: iphoneos-arm
+Version: 1.0
+Maintainer: Bun
+Installed-Size: 488
+Filename: debs/com.bun.turbostore_1.0_iphoneos-arm.deb
+Size: 267906
+MD5sum: 9766846380ababdcf105ec545262a3c3
+SHA1: fdd4d31ff7f6a87bd68dea051562f199c6c83c37
+SHA256: 5a005b12ac11bd2b24c60d137b6c707d53d3ee3b8c965a169cbe72585c5ecf8e
+SHA512: f70e78a4d9e152e01f6b0779e7cf1f01816e4be04b2105d191c85efc515574780dbe74b97ed68f9a285017121d1665c6972eb48b4e572986b423197309baf86e
+Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; nút Tải về tải trực tiếp file .ipa về máy (lưu Documents/IPAs/), mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
+Name: TurboStore
+
