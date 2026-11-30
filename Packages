@@ -30,6 +30,22 @@ Description: 1.1: them log chan doan + sua ten muc tieng Viet. Sap xep lai Cai d
 Name: iOS 26 Settings
 Author: Bun
 
+Package: com.bun.ios26settings
+Architecture: iphoneos-arm
+Version: 1.2
+Section: Tweaks
+Maintainer: Bun
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 6.0)
+Filename: debs/com.bun.ios26settings_1.2_iphoneos-arm.deb
+Size: 25574
+MD5sum: 4818adf9fb2e517bc9cd0dc3535917c3
+SHA1: 8223c1e2464f22de5b9fb0043e5aaa47c6bb7bf1
+SHA256: 3fd534bc0ee5f8f93f5221d472823e7f98a113d52f6ee8d2e5f75b77ae3a2522
+SHA512: 804a7b90621733267b64911f5acb09e9157073d62e0223c63c5fd1b17e3182545a46690dcb16bdd444dba55edc3c73772d4bb0641ddbc4c008c9085d625fb115
+Description: 1.2: bo %hook (khong chay tren may that), hook truc tiep trong %ctor bang MSHookMessageEx + du phong method_setImplementation, log day du tung buoc + cap hook 64. Sap xep lai Cai dat goc kieu moi va them muc Giao dien (do sang that, hinh nen, giai phong RAM). Chi dung dieu khien that tren iOS 6.
+Name: iOS 26 Settings
+Author: Bun
+
 Package: com.bun.ios6-ramboost
 Architecture: iphoneos-arm
 Version: 1.0
