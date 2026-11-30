@@ -210,3 +210,17 @@ SHA512: a0221f1c33288fb4a044ac7cd9289fd7da1ec9d1ae09bc3856684d8821dd7436bf9fc9ce
 Description: Trình duyệt web cho iPhone/iPad cũ (iOS 6 trở lên) — tab, dấu trang, lịch sử, tìm kiếm, chặn quảng cáo/tracker, đổi tác nhân di động/máy tính, tìm trong trang, chế độ đọc/tối, cỡ chữ, riêng tư, tải file, chia sẻ. Tự ghi log vào turbobrowser-log.txt và tự gửi lên GitHub khi xuống nền, thoát app, hoặc bấm "Gửi log ngay" trong Cài đặt. Khi máy đã cài Web Port qua Cydia và bật cho TurboBrowser trong Cài đặt > lululab, app lướt web hiện đại bằng engine mới; chưa bật thì vẫn lướt bằng engine có sẵn của máy.
 Name: TurboBrowser
 
+Package: com.bun.turbobrowser
+Architecture: iphoneos-arm
+Version: 1.2
+Maintainer: Bun
+Installed-Size: 400
+Filename: debs/com.bun.turbobrowser_1.2_iphoneos-arm.deb
+Size: 150228
+MD5sum: b461104d60bc46f72605b492bc1d35bb
+SHA1: 426bed0ed7de7802e9add96a6cb6116c12535497
+SHA256: cd762f9b28b9691f06f346527070b7e031b098cd3da534687fb41a59fadc7473
+SHA512: f6a0e519eebedcc3d48fcf4da11744f3d2fcdee28fcd43fc3068189ec290945f605d8ce5a8495b5ab2add8c1110c956bd9ec0a0d74cad2314829a646466554f1
+Description: Trình duyệt web cho iPhone/iPad cũ (iOS 6 trở lên) — tab, dấu trang, lịch sử, tìm kiếm, chặn quảng cáo/tracker, đổi tác nhân di động/máy tính, tìm trong trang, chế độ đọc/tối, cỡ chữ, riêng tư, tải file, chia sẻ. Tự ghi log vào turbobrowser-log.txt và tự gửi lên GitHub khi xuống nền, thoát app, hoặc bấm "Gửi log ngay" trong Cài đặt. Khi máy đã cài Web Port qua Cydia và bật cho TurboBrowser trong Cài đặt > lululab, app lướt web hiện đại bằng engine mới; chưa bật thì vẫn lướt bằng engine có sẵn của máy. Bản 1.2 làm lại giao diện theo phong cách TurboTV (nền tối + xanh nitro), tự sửa ảnh lười tải khi mở trang, thêm nút Sao chép log và đường dẫn file log trong Cài đặt.
+Name: TurboBrowser
+
