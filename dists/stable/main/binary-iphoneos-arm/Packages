@@ -360,6 +360,20 @@ Name: TurboBrowser
 
 Package: com.bun.turbostore
 Architecture: iphoneos-arm
+Version: 1.0.1
+Maintainer: Bun
+Installed-Size: 488
+Filename: debs/com.bun.turbostore_1.0.1_iphoneos-arm.deb
+Size: 273316
+MD5sum: 319b6aefd496ef29142e3c43f4bcbf04
+SHA1: 8c7a92139f835656a04a26c9dc2fcdc3c24d8114
+SHA256: 75c8b7000e09468d15b9efc850b547448ea91572d296326f90919ee0dcfc537f
+SHA512: a9045cf453cfe7fb0eba197c61550894a08e2df481d717c906d212ce0f27bf0a2926a369352794b2a47fc8122297861ec91bebf011813754ff5db48b68ca9df5
+Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; nút Tải về tải trực tiếp file .ipa về máy (lưu Documents/IPAs/), mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
+Name: TurboStore
+
+Package: com.bun.turbostore
+Architecture: iphoneos-arm
 Version: 1.0
 Maintainer: Bun
 Installed-Size: 488
