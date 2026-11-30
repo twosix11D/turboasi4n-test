@@ -43,6 +43,20 @@ SHA512: dcee2bf503f6db7b5b348c562c87b9b795adca6aff60bd5e3cf1811ca8fff3ea2f245aae
 Description: Ban test gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.2.9: chan doan chuyen sau len log — sampler 100 Hz top 10/5s ([SAMPLE], doan theo [SCENE] khi FPS tut manh — vao map), thao tac chan hien tai tung thread (blk= + [BLOCKED]), P95/P99 + 1% Low FPS, ten thread trong dong thread failed, truong arch trong format AOT v2 (v1 van nap duoc); 1.2.8: sua man den mini 2 — BGRA TexSubImage2D bi tu choi 0x0502 (LOG-128), presentFrame roi thich ung ve RGBA + swap khi upload BGRA loi (1 lan/phien app, sticky qua cac game); 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
 Name: Turbo J2ME
 
+Package: com.bun.solidglass-ios6
+Architecture: iphoneos-arm
+Version: 26.1
+Section: Themes
+Maintainer: Bún
+Filename: debs/com.bun.solidglass-ios6_26.1_iphoneos-arm.deb
+Size: 13396908
+MD5sum: aad14862150523c3681e0b42721b78a7
+SHA1: 9ba5e5ed05dafb5f8c4e888234ab108105721222
+SHA256: a61eee7301ef5c8822f4f9ecbab6547eeb7fb4fab9029058b29be4377baff337
+SHA512: ee8ff2e18ea197ccf5792493024f748a42e83c35766734a9fae959e7790906ffdbfdcefc309e87a4724742dd354e2f484769878046e74cbb1e5b97c1763056a5
+Description: Solid Glass 26 ported for iOS 6 iPad (WinterBoard) - Light/Dark/Clear Light/Clear Dark
+Name: Solid Glass 26 for iOS 6
+
 Package: com.bun.tubepro
 Architecture: iphoneos-arm
 Version: 1.17.22
