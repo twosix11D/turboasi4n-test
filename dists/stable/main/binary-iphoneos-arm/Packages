@@ -179,3 +179,20 @@ Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
 SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
 Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
 
+Package: com.bun.tubepro
+Architecture: iphoneos-arm
+Version: 1.17.30
+Maintainer: Bun
+Installed-Size: 5924
+Filename: debs/com.bun.tubepro_1.17.30_iphoneos-arm.deb
+Size: 3937830
+MD5sum: c5e4849f4ed682aa1cce3477d84b9be3
+SHA1: f245e4bfba153e165ce6ee0a127f3c1dc9f802c9
+SHA256: 880a6b2b45b12b13c05852152937e10d5f93706fc975ee7b39e360bed619f0b1
+SHA512: b66657f6aa445ebd4f76c8963c9cd78460691903255ebcafb059f0f2fd9bbf347d2cc9cbf7a25149e9bb586c9822ba3cecf6d7be581e488783d25fb402302fb0
+Description: YouTube cho iPhone/iPad cu (iOS 5 tro len) — xem 1080p, mini player, PiP, phat nen, hen gio tat, 10 ngon ngu. 1.17.27: Lượt phát đã đăng nhập lấy mã xác thực từ server riêng trước khi gọi /player (cache 30 phút); không lấy được mã vẫn phát như cũ. 1.17.28: Trả lại tab Shorts vào tab bar (vị trí 2, sau Trang chủ); chuông/avatar/đăng nhập/drawer theo vị trí tab mới. 1.17.29: Gợi ý tìm kiếm; Shorts mượt hơn (buffer 3s, pre-roll, feed vô hạn); gộp Nhà phát triển + AI trong Cài đặt; sheet Cài đặt phát theo theme kính; tải video xem offline (không giới hạn dung lượng). 1.17.30: Shorts mở lên phát 360p ngay, 1–2 giây sau tự lên 1080p (giữ nguyên vị trí phát); mạng yếu hoặc RAM thấp thì ở yên 360p.
+Name: TurboTV
+Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
+SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
+Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
+
