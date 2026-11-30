@@ -6,20 +6,20 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: TurboTV Cydia repository
-Date: Mon, 30 Nov 2026 11:56:52 UTC
+Date: Mon, 30 Nov 2026 13:55:26 UTC
 
 MD5Sum:
- e90c8711e812a2fb2655a5b2f7264ab3 16979 main/binary-iphoneos-arm/Packages
- 1a0d6cd2c6efe77f04b3f4733ccd23b1 5766 main/binary-iphoneos-arm/Packages.gz
- b8f74bc5da5f76ef13784704f423b5ea 5934 main/binary-iphoneos-arm/Packages.bz2
- 76931d38a9ff434a9ef48f07eaf7311b 5328 main/binary-iphoneos-arm/Packages.xz
+ ce4957f4b6d2766bf54853605aacd63f 18547 main/binary-iphoneos-arm/Packages
+ 7806b0c91d03c02ac024880f4b3aa50b 6177 main/binary-iphoneos-arm/Packages.gz
+ 3f92a4923808e41ea0ff35c204c02114 6280 main/binary-iphoneos-arm/Packages.bz2
+ 7c08b061774fac6ce394826f34db20f5 5688 main/binary-iphoneos-arm/Packages.xz
 SHA1:
- c0528b5247706807eee3116b25ffe84983cc4ed9 16979 main/binary-iphoneos-arm/Packages
- c382ccfb5ae62034eb795991ea811d06917bfa4f 5766 main/binary-iphoneos-arm/Packages.gz
- c473d96f8c6b385f903e21094cf3fea66ef592f7 5934 main/binary-iphoneos-arm/Packages.bz2
- 9ca77df6b72bb7fe28fc633aa545fbef3ffb3cc9 5328 main/binary-iphoneos-arm/Packages.xz
+ 49e121a1ec20f54302aba13a2f981c3be7510957 18547 main/binary-iphoneos-arm/Packages
+ 024a76a0a3afd8ccde524844602f0f9f75a9eecd 6177 main/binary-iphoneos-arm/Packages.gz
+ c9e41b4b13b081c25b20c83a89ac4c4c73a85e21 6280 main/binary-iphoneos-arm/Packages.bz2
+ ca687727810bf303677a0187fcfcef40e08fe513 5688 main/binary-iphoneos-arm/Packages.xz
 SHA256:
- 172d2368df17848dd2450f74259cc1a5c12befc1a237172d0854f0baed63b160 16979 main/binary-iphoneos-arm/Packages
- 57bedb905c5bb3ecf8952b1d3820569064eae147f58acba897d7239799ba508e 5766 main/binary-iphoneos-arm/Packages.gz
- 677b03b200fca539f53a3d1c0f22af1aceeebfcabee836c43e23aa65dca14bf1 5934 main/binary-iphoneos-arm/Packages.bz2
- 4b70be685eccd0a82731d0b425fb9c02696fba9bb20dd4d7c0fdede9161ccb77 5328 main/binary-iphoneos-arm/Packages.xz
+ c5a3d722e21bd3df3fa663ccd6b2d497da548cd7352405b1c4279e250103ea40 18547 main/binary-iphoneos-arm/Packages
+ 34808a07876baf6c5003cffc31ad477af9013c3223b97ffd272ded90bd24ad3a 6177 main/binary-iphoneos-arm/Packages.gz
+ 39a1dbd75d2f61074a5cbbb175092087467af48ec6ea0510db653a8743573b3f 6280 main/binary-iphoneos-arm/Packages.bz2
+ 2113ed135c7be77e611324742df34c3c88b4ac65286a041a0ebc86397ce08ece 5688 main/binary-iphoneos-arm/Packages.xz
