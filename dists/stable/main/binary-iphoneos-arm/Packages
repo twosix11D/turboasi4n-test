@@ -196,3 +196,17 @@ Depiction: https://twosix11d.github.io/turboasi4n/depiction.html
 SileoDepiction: https://twosix11d.github.io/turboasi4n/depiction.json
 Icon: https://twosix11d.github.io/turboasi4n/CydiaIcon.png
 
+Package: com.bun.turbobrowser
+Architecture: iphoneos-arm
+Version: 1.1
+Maintainer: Bun
+Installed-Size: 396
+Filename: debs/com.bun.turbobrowser_1.1_iphoneos-arm.deb
+Size: 137548
+MD5sum: e3ba36eb9d29779731728df1420cf835
+SHA1: 949c64d6ae9bb978aa108f6cd59eac9e09566d2b
+SHA256: fcbc0556b0eb1b0486031351fe623a8e000fd28716ed19395415cdc2d1939615
+SHA512: a0221f1c33288fb4a044ac7cd9289fd7da1ec9d1ae09bc3856684d8821dd7436bf9fc9ce0d91920de4b21b8f52caed7387d62513bb1ce724a9b7d8c952f033cb
+Description: Trình duyệt web cho iPhone/iPad cũ (iOS 6 trở lên) — tab, dấu trang, lịch sử, tìm kiếm, chặn quảng cáo/tracker, đổi tác nhân di động/máy tính, tìm trong trang, chế độ đọc/tối, cỡ chữ, riêng tư, tải file, chia sẻ. Tự ghi log vào turbobrowser-log.txt và tự gửi lên GitHub khi xuống nền, thoát app, hoặc bấm "Gửi log ngay" trong Cài đặt. Khi máy đã cài Web Port qua Cydia và bật cho TurboBrowser trong Cài đặt > lululab, app lướt web hiện đại bằng engine mới; chưa bật thì vẫn lướt bằng engine có sẵn của máy.
+Name: TurboBrowser
+
