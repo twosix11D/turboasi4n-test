@@ -111,11 +111,11 @@ Version: 26.2
 Section: Themes
 Maintainer: Bún
 Filename: debs/com.bun.solidglass-ios6_26.2_iphoneos-arm.deb
-Size: 36780002
-MD5sum: 24680774ef73b8bd267f8dc64bb4863f
-SHA1: 04f97808f22d2b0b336a97f6eddaec3ea3c5d968
-SHA256: 7254098713bd9f9a8d9d2243b1ca4af49077a242938da763e2294a5568b9a992
-SHA512: 80c0eb1e415b979a67b4729371409a679460b8957f302ef625e19906e6f68581be67cdd07704e14c476ea395d7785462932f9f1e04c2b2dbe81c4ad31a013662
+Size: 19509538
+MD5sum: 19aff96a9f98bb1ead2cde61e58b0f59
+SHA1: 469440db48502774c398fa7bd586039b03dcbc5d
+SHA256: 05961496a8e3d0f3ad25234067d13502852f71870559ec0dea3b8cef90fcae35
+SHA512: b2c1ad9905558c9e30171b07b7e02a3e28a769c5f463f247900f0414626f6c5109adb47b6686129e52a45b761a43e10cd9710c0bb43dbedca7b6ff0084e8cc2e
 Description: Solid Glass 26 ported for iOS 6 iPad (WinterBoard) - Light/Dark/Clear Light/Clear Dark - 26.2: them duong dan icon cu iOS 6 (Bundles Icon-72 + Icons)
 Name: Solid Glass 26 for iOS 6
 
