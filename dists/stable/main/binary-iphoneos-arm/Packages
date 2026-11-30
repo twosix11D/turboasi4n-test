@@ -149,6 +149,20 @@ SHA512: 56ec1c14c196b1016c0103a29ec3a9a5bc0005b0860ec19f78226edaec4cd7d274870cc1
 Description: Solid Glass 26 ported for iOS 6 iPad (WinterBoard) - Light/Dark/Clear Light/Clear Dark - 26.3: them postinst uicache + xoa cache icon SpringBoard (8 icon stock con lai o 26.2)
 Name: Solid Glass 26 for iOS 6
 
+Package: com.bun.solidglass-ios6
+Architecture: iphoneos-arm
+Version: 27.0
+Section: Themes
+Maintainer: Bún
+Filename: debs/com.bun.solidglass-ios6_27.0_iphoneos-arm.deb
+Size: 23318310
+MD5sum: ad04c427dd48073cb8e01d43cacdcb6b
+SHA1: bde42ccb0025b29564b282ad2d6539bd2d154578
+SHA256: ce0ea9afd9bd72b373ac90bd90e00a6e193157afb764c56eab9490775e1e86bf
+SHA512: 7e499e086d3552e11477060591f7cf954348985230064b557f8af90cfce1ee08bf3b7155a88801319bb2100f60423282941ec3820e1974fe9b512feab1758fa0
+Description: Solid Glass 27 ported for iOS 6 iPad (WinterBoard) - Light/Dark/Clear Light/Clear Dark - 27.0: giao dien iOS 27 + postinst uicache xoa cache icon SpringBoard
+Name: Solid Glass 27 for iOS 6
+
 Package: com.bun.tubepro
 Architecture: iphoneos-arm
 Version: 1.17.22
