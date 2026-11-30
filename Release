@@ -6,23 +6,23 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: TurboTV Cydia repository
-Date: Sun, 29 Nov 2026 23:22:03 UTC
+Date: Mon, 30 Nov 2026 00:17:24 UTC
 
 MD5Sum:
- 6a25a7d4abc6b5905bbb24105eb211e1 12985 Packages
- 6c72c1b4ba124c0e7699af3bfe130cb3 4623 Packages.gz
- 07fe3705222b43134669c2b034da4455 4823 Packages.bz2
- 82bbe7fa6ecff77ea8f3dc2c35eeab85 4324 Packages.xz
+ 864e563df882600376f6c2985caa4e6d 14509 Packages
+ 2cd7c17a3f23d5b7fb06fbfc1e96b2d2 4923 Packages.gz
+ b1ca44dacf288e394f9aabaab5911ca5 5135 Packages.bz2
+ 1597601f8ba0b0e079ec5871927709af 4584 Packages.xz
  6bdde0a6f5edfee1333acfda92db6dd3 27688 vietqr.png
 SHA1:
- b97a4fde1a0a56a88a95500456d376ed21df081f 12985 Packages
- b5fbd202a6c404ce11f6cafb4d8109751cef37dd 4623 Packages.gz
- 589b4b07aabe5890edec2a5151a0e119fc347582 4823 Packages.bz2
- b252302915304dfe350cad2886186444ccfda055 4324 Packages.xz
+ 6b318486eacb0995188c2cd9335ee3109efd4268 14509 Packages
+ 69ce679892cf4fb5f07eaa3e6e0665b139b4542e 4923 Packages.gz
+ 91813040b2850a4a5b4c7a1e8855a4c8618f5fa3 5135 Packages.bz2
+ ba420fc88ae8c5af74a1dc8fcaf32e50b607a9ab 4584 Packages.xz
  e3b533e7ede92eca27570ee07bffbd3b49eaaad9 27688 vietqr.png
 SHA256:
- 0c576d7e7aa04590e512d1f065acb4cac0d3adbee089cc7988589ba8c6e0c263 12985 Packages
- bf7ab0e08a9ccfd92f2fdf8ce685aa3c9631cb228c6d1f3d44def9a753e1940a 4623 Packages.gz
- 35cdab778a94bdd99c43b15840fcf1c8682f6c977edc9a513a3456676d072d79 4823 Packages.bz2
- acd7b2a0a6850c3a7132192adc5c16c3b4d01d9716f2c2c0cbb2d0423ee03427 4324 Packages.xz
+ 31f6dbcd2aa98fcda1579549c311cf189baefa0558752b9525c5764e881c1d4d 14509 Packages
+ 5f525dc7144cccca62e118e5f7cca7c06b2491896bc14527f8e11fe6ea3353da 4923 Packages.gz
+ a981becdc0680bde53595273ac0eab707c1c77db8ac6f9e4c85fbc3be30e8fa1 5135 Packages.bz2
+ 2eefec3c971740b3309e32415f9dc70c2a73f1577c049b64d84fe52dbe2108ad 4584 Packages.xz
  22fc6b0f49a3e45751d5d59544d1413577b5ff437f59127c2109e6b7cf03de67 27688 vietqr.png
