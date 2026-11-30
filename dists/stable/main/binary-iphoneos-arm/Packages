@@ -14,6 +14,22 @@ Description: Sắp xếp lại Cài đặt gốc kiểu mới và thêm mục Gi
 Name: iOS 26 Settings
 Author: Bun
 
+Package: com.bun.ios26settings
+Architecture: iphoneos-arm
+Version: 1.1
+Section: Tweaks
+Maintainer: Bun
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 6.0)
+Filename: debs/com.bun.ios26settings_1.1_iphoneos-arm.deb
+Size: 24680
+MD5sum: a80631db2f1747fde28e73753de4e20a
+SHA1: 30bdc218beb3d284001ba74df0a3b7e9d153da74
+SHA256: f52e5763e1bc7abdc36ace8ae075cfcd3379b708fb32fa49ae5eab0d3a071295
+SHA512: fdb620ce488acfacb07d598c16dc9fac559f3a7a4e1cc6d1f83aa55515b8bf816f53a70d5e13f12f5ac6b606c66a7cb8dde022e37321eb76c230fe3ffd118efe
+Description: 1.1: them log chan doan + sua ten muc tieng Viet. Sap xep lai Cai dat goc kieu moi va them muc Giao dien (do sang that, hinh nen, giai phong RAM). Chi dung dieu khien that tren iOS 6.
+Name: iOS 26 Settings
+Author: Bun
+
 Package: com.bun.ios6-ramboost
 Architecture: iphoneos-arm
 Version: 1.0
@@ -87,6 +103,20 @@ SHA1: 9ba5e5ed05dafb5f8c4e888234ab108105721222
 SHA256: a61eee7301ef5c8822f4f9ecbab6547eeb7fb4fab9029058b29be4377baff337
 SHA512: ee8ff2e18ea197ccf5792493024f748a42e83c35766734a9fae959e7790906ffdbfdcefc309e87a4724742dd354e2f484769878046e74cbb1e5b97c1763056a5
 Description: Solid Glass 26 ported for iOS 6 iPad (WinterBoard) - Light/Dark/Clear Light/Clear Dark
+Name: Solid Glass 26 for iOS 6
+
+Package: com.bun.solidglass-ios6
+Architecture: iphoneos-arm
+Version: 26.2
+Section: Themes
+Maintainer: Bún
+Filename: debs/com.bun.solidglass-ios6_26.2_iphoneos-arm.deb
+Size: 19509538
+MD5sum: 19aff96a9f98bb1ead2cde61e58b0f59
+SHA1: 469440db48502774c398fa7bd586039b03dcbc5d
+SHA256: 05961496a8e3d0f3ad25234067d13502852f71870559ec0dea3b8cef90fcae35
+SHA512: b2c1ad9905558c9e30171b07b7e02a3e28a769c5f463f247900f0414626f6c5109adb47b6686129e52a45b761a43e10cd9710c0bb43dbedca7b6ff0084e8cc2e
+Description: Solid Glass 26 ported for iOS 6 iPad (WinterBoard) - Light/Dark/Clear Light/Clear Dark - 26.2: them duong dan icon cu iOS 6 (Bundles Icon-72 + Icons)
 Name: Solid Glass 26 for iOS 6
 
 Package: com.bun.tubepro
