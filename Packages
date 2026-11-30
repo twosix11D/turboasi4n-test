@@ -1,3 +1,35 @@
+Package: com.bun.ios26settings
+Architecture: iphoneos-arm
+Version: 1.0
+Section: Tweaks
+Maintainer: Bun
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 6.0)
+Filename: debs/com.bun.ios26settings_1.0_iphoneos-arm.deb
+Size: 20546
+MD5sum: bbe347ca04c4d809d34becb631876fb6
+SHA1: 232b49973a82f5bbe83250ef57cd9f7d3fed11c5
+SHA256: 5998d38695401a043752598e3d1ea2330f1aeb86f0248a238ee2d4886ecfed30
+SHA512: 55601241d47eeb48dbfe29bc6152fbc5fef4623ab2aee66575def7e59f520a50689cee6239c17ffffdeab6bd1f3dede2eeac72497db6ae64ee33e1a83ec0d1b7
+Description: Sắp xếp lại Cài đặt gốc kiểu mới và thêm mục Giao diện (độ sáng thật, hình nền, giải phóng RAM). Chỉ dùng điều khiển thật trên iOS 6.
+Name: iOS 26 Settings
+Author: Bun
+
+Package: com.bun.ios6-ramboost
+Architecture: iphoneos-arm
+Version: 1.0
+Priority: optional
+Section: Tweaks
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.ios6-ramboost_1.0_iphoneos-arm.deb
+Size: 11586
+MD5sum: 90c2285b6d9c9d7861be169ecf8d78f2
+SHA1: a9492fee61942d19641d7fe1f3d5ff8cc8166f3c
+SHA256: 00fda56d49dd6bcff66047b0a61eb490a8a285199bd97d50c411a6a5f907366d
+SHA512: e93e45317c5bf107b186b210e2da69de23ec0d0ad5fad9fe4f4aa1782d553462f9b15cba3c86741555e99fe9a729c26e8c2b50a6f7d18999b805c7af0412ed3a
+Description: Giai phong RAM cho iPad mini 1 iOS 6 (512 MB): purge bo nho, don cache an toan, tat daemon thua. Khong tang RAM phan cung — chi giam bi he thong giet app (jetsam) va do giat. Co khoi phuc day du.
+Name: Bun RAM Boost (iOS 6)
+
 Package: com.bun.jitprobe
 Architecture: iphoneos-arm
 Version: 1.0
