@@ -400,3 +400,17 @@ SHA512: f70e78a4d9e152e01f6b0779e7cf1f01816e4be04b2105d191c85efc515574780dbe74b9
 Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; nút Tải về tải trực tiếp file .ipa về máy (lưu Documents/IPAs/), mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
 Name: TurboStore
 
+Package: com.bun.turbostore
+Architecture: iphoneos-arm
+Version: 1.1
+Maintainer: Bun
+Installed-Size: 692
+Filename: debs/com.bun.turbostore_1.1_iphoneos-arm.deb
+Size: 306102
+MD5sum: a0cbd7129be60e12a42a0cb282ea5249
+SHA1: 633670db40336912c5245e17109a8262c89e3ac4
+SHA256: 047402cd145398a6e6757400e40ddb02097241da7ed2a768d8e650747a25b609
+SHA512: bffcf29861b983d48fc15d5fd37b5025dfbd0c36213e26c5a68602e91726f9c3c7fa03db2504ab5d0ea9dc824e216dbd5775f3884365b52eb314d777d7d0a96b
+Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — 468 app từ 98 nguồn; hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; nút Tải về cài trực tiếp qua itms-services khi biết bundle-id (14 app, suy từ tên file, chưa kiểm chứng), các app còn lại tải trực tiếp file .ipa về máy (lưu Documents/IPAs/), mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
+Name: TurboStore
+
