@@ -442,3 +442,17 @@ SHA512: a432b6fb5006d8dae5a663ea1ec715fa29ba7f9fe68ce8813dc2cb53202ca6a22d9cfd02
 Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — 468 app từ 98 nguồn; hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; mục "Theo iOS" phân loại riêng 4 nhóm iOS 6/9/12/16, tự nhận diện iOS máy và mở sẵn nhóm đúng; nút Tải về tải file .ipa về máy rồi TỰ CÀI LUÔN bằng IPA Installer Console (cần gói com.autopear.installipa + AppSync Unified trên máy jailbreak), chưa có thì rơi về cài trực tiếp qua itms-services với bundle-id đọc từ chính file .ipa, rồi mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
 Name: TurboStore
 
+Package: com.bun.turbostore
+Architecture: iphoneos-arm
+Version: 1.4
+Maintainer: Bun
+Installed-Size: 812
+Filename: debs/com.bun.turbostore_1.4_iphoneos-arm.deb
+Size: 364106
+MD5sum: b298a7ecec9954bc94ede9f1c408c9f7
+SHA1: 169a2d461ea86d19c4300eb34903d6b2c9107200
+SHA256: d8316d03ef06631b50627caec4d490610458e4b87dad188176b4b585704ff25b
+SHA512: 2812df4adfba4b5291ab2349ce65d9367e7c68f9fa90eb88e2124994f8c5c7d772cecc3be1ebc88a6ad56c607d42f62aaf30ad3d659dd6bcbc6924dd016d2f56
+Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — 56846 app / 140634 phiên bản từ kho 43k (tải về lúc mở lần đầu) + 468 app cũ kèm sẵn; hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; mục "Theo iOS" phân loại riêng 4 nhóm iOS 6/9/12/16, tự nhận diện iOS máy và mở sẵn nhóm đúng; nút Tải về tải file .ipa về máy rồi TỰ CÀI LUÔN bằng IPA Installer Console (cần gói com.autopear.installipa + AppSync Unified trên máy jailbreak), chưa có thì rơi về cài trực tiếp qua itms-services với bundle-id đọc từ chính file .ipa, rồi mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
+Name: TurboStore
+
