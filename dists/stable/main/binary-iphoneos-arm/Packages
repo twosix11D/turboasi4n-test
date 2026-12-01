@@ -458,6 +458,20 @@ Name: TurboStore
 
 Package: com.bun.turbostore
 Architecture: iphoneos-arm
+Version: 1.4.2
+Maintainer: Bun
+Installed-Size: 1020
+Filename: debs/com.bun.turbostore_1.4.2_iphoneos-arm.deb
+Size: 400782
+MD5sum: 379f57cacd714fc23500ca4170a3d10e
+SHA1: f7b9c4a229e273103cf269b05edbe3fd8cefaff7
+SHA256: 6007bfcae2359021a99564fd9d8ba035d0ecfbb75482c229918a6c9ddb877c6d
+SHA512: cc3a4eb3ae97ba4ba591f8264c822a267859417a4cdceaa0c5f4ad22d8691f303c5c9fdae47215b12a1c3229e4b6945dc94c5de91aff830bdd379f47bd5c0f28
+Description: 1.4.2 icon full 512 từ App Store (tra iTunes theo bundle-id, lỗi thì về icon kho) + icon cho 468 app cũ kèm app (khớp tên với kho 43k). 1.4.1 sửa crash khi import kho 43k (xả bộ nhớ từng dòng khi import, tự xóa kho dở dang và import lại sạch, dùng lại file catalog đã tải, hiện tiến độ import). Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — 56846 app / 140634 phiên bản từ kho 43k (tải về lúc mở lần đầu) + 468 app cũ kèm sẵn; hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; mục "Theo iOS" phân loại riêng 4 nhóm iOS 6/9/12/16, tự nhận diện iOS máy và mở sẵn nhóm đúng; nút Tải về tải file .ipa về máy rồi TỰ CÀI LUÔN bằng IPA Installer Console (cần gói com.autopear.installipa + AppSync Unified trên máy jailbreak), chưa có thì rơi về cài trực tiếp qua itms-services với bundle-id đọc từ chính file .ipa, rồi mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
+Name: TurboStore
+
+Package: com.bun.turbostore
+Architecture: iphoneos-arm
 Version: 1.4
 Maintainer: Bun
 Installed-Size: 812
