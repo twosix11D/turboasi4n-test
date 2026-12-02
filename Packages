@@ -358,6 +358,21 @@ SHA512: 932b38072297c7f31abe30f203cc7148d0a2be312a061f45d8be35970bb8dd8319c992dc
 Description: Trình duyệt web cho iPhone/iPad cũ (iOS 6 trở lên) — tab, dấu trang, lịch sử, tìm kiếm, chặn quảng cáo/tracker, đổi tác nhân di động/máy tính, tìm trong trang, chế độ đọc/tối, cỡ chữ, riêng tư, tải file, chia sẻ. Tự ghi log vào turbobrowser-log.txt và tự gửi lên GitHub khi xuống nền, thoát app, hoặc bấm "Gửi log ngay" trong Cài đặt. Khi máy đã cài Web Port qua Cydia và bật cho TurboBrowser trong Cài đặt > lululab, app lướt web hiện đại bằng engine mới; chưa bật thì vẫn lướt bằng engine có sẵn của máy. Bản 1.3 tải web nhanh hơn (chặn quảng cáo tra cứu nhanh, chỉ làm việc nặng khi trang tải xong hẳn, JS sửa ảnh gộp 1 lần chạy, chẩn đoán tốc độ tải trong log) và giao diện kiểu Cốc Cốc (trang bắt đầu nền ảnh thay được + lưới lối tắt + mục Khám phá tin Việt, menu Công cụ có Thẻ mới/ẩn danh, Dịch, toàn màn hình, lưu trang offline, lưu PDF).
 Name: TurboBrowser
 
+Package: com.bun.turboj2me-a5
+Architecture: iphoneos-arm
+Version: 1.3.0
+Section: Test
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.turboj2me-a5_1.3.0_iphoneos-arm.deb
+Size: 7477088
+MD5sum: b82f312e346d94e350f61dd39e3b3a64
+SHA1: 7a30176cdd561580cd9df7c6d071a39bf4ec04e4
+SHA256: 5391371d55ad3236a818937d0cae7e0ea26bdaefe011700a9f8a5f017e4d762e
+SHA512: b651e89d1af2558b8a88442acd8d48fe23f91d9db91fbcefd68a7fb0043d5d282f4fece2d19d4bc4cf14906b261ad4e6fe847c8f14c96762f484f2feb4afd8d0
+Description: Ban RIENG toi uu cho chip A5 (iPad mini 1 / iPhone 4S-class) — cai SONG SONG voi Turbo J2ME 1.2.10 (com.bun.phonemetest) tren cung mot may de so sanh, khong ghi de ban cu. Gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.3.0: duong ve — blend A premultiplied 16-bit exact (mac dinh TAT, cong tac trong Cai dat), drawRGB chi copy slice, dirty cap 8->16, counter memcmp/dirty; [SCENE] sua triet de — timestamp nen thay co BOOL race, dieu kien khung-cham, bo mau frame-time xuyen nen; MIDI cache WAV theo SHA-256 (giup lan load thu 2 cung ban nhac); deopt theo method + ly do + in top-deopt dinh ky moi 50 lan; AOT .bak fallback khi file chinh hong; flush AOT giua phien ~120s; log phase start_midlet + jit_compile_us; giu nguyen mang/GC/JIT/AOT 1.2.10; hot threshold GIU 128 (A/B 15 run: hieu ung duoi nhieu 5-8%); direct-call final BO (ky vong <1% khung); 1.2.10: sua mang game — dem ghi + gop write (A1), SO_RCVBUF/SO_SNDBUF 64KB + dem doc 32KB (A2), keepalive 60s (A5), cache String.hashCode (P5), [SAMPLE] 256 byte; 1.2.9: chan doan chuyen sau len log — sampler 100 Hz top 10/5s ([SAMPLE], doan theo [SCENE] khi FPS tut manh — vao map), thao tac chan hien tai tung thread (blk= + [BLOCKED]), P95/P99 + 1% Low FPS, ten thread trong dong thread failed, truong arch trong format AOT v2 (v1 van nap duoc); 1.2.8: sua man den mini 2 — BGRA TexSubImage2D bi tu choi 0x0502 (LOG-128), presentFrame roi thich ung ve RGBA + swap khi upload BGRA loi (1 lan/phien app, sticky qua cac game); 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
+Name: Turbo J2ME A5
+
 Package: com.bun.turbostore
 Architecture: iphoneos-arm
 Version: 1.0.1
