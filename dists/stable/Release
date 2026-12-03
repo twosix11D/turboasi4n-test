@@ -6,20 +6,20 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: TurboTV Cydia repository
-Date: Thu, 03 Dec 2026 16:52:30 UTC
+Date: Thu, 03 Dec 2026 16:56:15 UTC
 
 MD5Sum:
- ad0618f1d64addb0aef6eea214f7ec68 46040 main/binary-iphoneos-arm/Packages
- 63faf9dde7823748a31e7a1999325611 13466 main/binary-iphoneos-arm/Packages.gz
- 1da7b016788cb0dfdba37f3e4e44fd98 13068 main/binary-iphoneos-arm/Packages.bz2
- 16e3415769e8cab8084e5f2babcc5bf7 11968 main/binary-iphoneos-arm/Packages.xz
+ 32352e5e4b6fe03850b53e43c2c87686 47080 main/binary-iphoneos-arm/Packages
+ 2e7663338b2e4c4a69ebfe8609cca2b3 13658 main/binary-iphoneos-arm/Packages.gz
+ 96433f77a118fd1dc09862a13dd77c84 13293 main/binary-iphoneos-arm/Packages.bz2
+ a43ed464476c4bfbc75f365c2ebdf6fc 12140 main/binary-iphoneos-arm/Packages.xz
 SHA1:
- 354e5dd2dd7e4b9a5f771a2c9b7c944e29c283be 46040 main/binary-iphoneos-arm/Packages
- 3241a263eb6aa942b3f5c2e79a5a2ef946c03840 13466 main/binary-iphoneos-arm/Packages.gz
- 1dcb6226a5a6a4ee5fc438d14fac865a630dc017 13068 main/binary-iphoneos-arm/Packages.bz2
- f8167405d9635281ad1c8dbda42bc831b22449a3 11968 main/binary-iphoneos-arm/Packages.xz
+ 1b28dce3fec8316da3fa88405f10086d8f24d023 47080 main/binary-iphoneos-arm/Packages
+ af0a745f7a2d2ef30773d5075b7d1263c523352c 13658 main/binary-iphoneos-arm/Packages.gz
+ d41e07a8f601f2b46b783443fb8edf5610693cbe 13293 main/binary-iphoneos-arm/Packages.bz2
+ 9c7a04df5a372e5a730c82513fa014a081360267 12140 main/binary-iphoneos-arm/Packages.xz
 SHA256:
- 6ff934f35776e3573e2f711697a1eda0c3d16680260c6587ce347c7d19eed4df 46040 main/binary-iphoneos-arm/Packages
- 669b0b8b062a2e2bc6fa46e63d21ed0e26d055aed5ffc9a856c2450533720ecb 13466 main/binary-iphoneos-arm/Packages.gz
- 562b481ba2ba62ea773668d25d4a2c9e61d0e8c968519b425be1891137d1ffd3 13068 main/binary-iphoneos-arm/Packages.bz2
- 5b0b0bc124ceae2f55fc12be152fcb6bb0e5f6e0d268e133b1ec240689867d04 11968 main/binary-iphoneos-arm/Packages.xz
+ 84061531b53e8a834252c6945744ec3be71262b4dd04e96eb60688d829a6f899 47080 main/binary-iphoneos-arm/Packages
+ 67aa392aacc2bf4a581982ad9a1efd3c2770b6d56ecffeb6c0efc1be93359814 13658 main/binary-iphoneos-arm/Packages.gz
+ 7b4cf379d6c20899bf407b5cfb2b102a936cf5995f461ee7d9755e2f0cbb0fb5 13293 main/binary-iphoneos-arm/Packages.bz2
+ 2996bb61188e44392dfc8f6b17bbda20bc07b4cf709657b09b7030ac61596061 12140 main/binary-iphoneos-arm/Packages.xz
