@@ -513,3 +513,17 @@ SHA512: 2812df4adfba4b5291ab2349ce65d9367e7c68f9fa90eb88e2124994f8c5c7d772cecc3b
 Description: Kho ứng dụng miễn phí cho iPhone/iPad cũ (iOS 6 trở lên) — 56846 app / 140634 phiên bản từ kho 43k (tải về lúc mở lần đầu) + 468 app cũ kèm sẵn; hiển thị icon, tên, phiên bản, dung lượng và iOS tối thiểu của từng app; tìm kiếm theo tên; mục "Dành cho iOS của bạn" chỉ hiện app chạy được trên iOS của máy; mục "Theo iOS" phân loại riêng 4 nhóm iOS 6/9/12/16, tự nhận diện iOS máy và mở sẵn nhóm đúng; nút Tải về tải file .ipa về máy rồi TỰ CÀI LUÔN bằng IPA Installer Console (cần gói com.autopear.installipa + AppSync Unified trên máy jailbreak), chưa có thì rơi về cài trực tiếp qua itms-services với bundle-id đọc từ chính file .ipa, rồi mở bằng Filza để cài (cần AppSync trên máy jailbreak). Chỉ app miễn phí / mã nguồn mở có link tải công khai, không app crack, không app trả phí bẻ khóa.
 Name: TurboStore
 
+Package: com.bun.turbozalo
+Architecture: iphoneos-arm
+Version: 1.0
+Maintainer: Bun
+Installed-Size: 500
+Filename: debs/com.bun.turbozalo_1.0_iphoneos-arm.deb
+Size: 185746
+MD5sum: abca376614244ba81715cbf9617c2793
+SHA1: 8a24d13ce208517a632d904ffbe27029d04f333d
+SHA256: 5fba528c5bdc496a9a328ab4ed9bf698ee66af4544e34148c9d8f4a555ec7757
+SHA512: 25991678a321f930dccc72b66bfe6044be2f604fb0bbea2f88ecfbcf1260ff1f319a5874b4cd796588a7739788746db0cced727f20d5d6b7af9ea0f82bbb8df7
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). Dung client khong chinh thuc (dua tren zca-js) — chi mot phien web cung luc, co nguy co khoa nick, nen test nick phu truoc. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
