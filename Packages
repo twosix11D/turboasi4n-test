@@ -470,6 +470,20 @@ SHA512: df340d2a1562d14890055286675edc270d8da485a0c6f086a5ecc59eb69e2dc7423e2ea2
 Description: Facebook NATIVE cho iPhone/iPad cu (iOS 6 tro len) — bang tin, Reels, thong bao, trang ca nhan, dang bai, ban be, nhom, su kien, da luu, Watch, stories, hien thi native (khong mo web). Dang nhap bang Safari (nut "Dang nhap bang Safari") de lay phien, dang nhap truc tiep trong app lam du phong, roi goi GraphQL noi bo cua Facebook. Gap trang dang nhap/checkpoint thi dung ngay va bao dang nhap lai. Log fb-native-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: fb_dtsg/lsd/cookie/URL video) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboFacebook Native
 
+Package: com.bun.turbofacebook.native
+Architecture: iphoneos-arm
+Version: 1.9.3
+Maintainer: Bun
+Installed-Size: 1736
+Filename: debs/com.bun.turbofacebook.native_1.9.3_iphoneos-arm.deb
+Size: 758946
+MD5sum: d8428e66a1e2a537492d287982b7ff10
+SHA1: 61e8bac282977f8a90a86eac500dfddd3bb320d6
+SHA256: 32279270b1ebc102a68adbfdcd0bcfdf307530f394e03c67cd999d38851c9bda
+SHA512: d69b489f676ccd30d6b68bcc205cd14b537316f7f834199c3b56f3dcef152f5b9a4e2d7e41330a7693b0adde0a83cde9a7821b34ed72f3f14c218e702e0a0982
+Description: Facebook NATIVE cho iPhone/iPad cu (iOS 6 tro len) — bang tin, Reels, thong bao, trang ca nhan, dang bai, ban be, nhom, su kien, da luu, Watch, stories, hien thi native (khong mo web). Dang nhap bang Safari (nut "Dang nhap bang Safari") de lay phien, dang nhap truc tiep trong app lam du phong, roi goi GraphQL noi bo cua Facebook. Gap trang dang nhap/checkpoint thi dung ngay va bao dang nhap lai. Log fb-native-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: fb_dtsg/lsd/cookie/URL video) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboFacebook Native
+
 Package: com.bun.turboj2me-a5
 Architecture: iphoneos-arm
 Version: 1.3.0
