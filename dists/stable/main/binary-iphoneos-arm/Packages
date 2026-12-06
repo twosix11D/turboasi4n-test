@@ -683,6 +683,20 @@ Name: TurboZalo
 
 Package: com.bun.turbozalo
 Architecture: iphoneos-arm
+Version: 1.0.4
+Maintainer: Bun
+Installed-Size: 532
+Filename: debs/com.bun.turbozalo_1.0.4_iphoneos-arm.deb
+Size: 196314
+MD5sum: 444b7c57caa8288a9aa7afbfb25cebd2
+SHA1: 584816e6a57de31da29ae41e189d10d0e60ae584
+SHA256: f8a1ec08a93df377ebe81e590930a4ff2febd80588a87168c17ea4d0e7fbe827
+SHA512: adb9ccaa5babb5ccca418fa5cd90a76f51c246d8b3e59aa3b77879b3710f042990a3fd9da4df4fd38e950d81796d701dd90ffdea9285d6661a7565498c038508
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). Dung client khong chinh thuc (dua tren zca-js) — chi mot phien web cung luc, co nguy co khoa nick, nen test nick phu truoc. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
+Package: com.bun.turbozalo
+Architecture: iphoneos-arm
 Version: 1.0
 Maintainer: Bun
 Installed-Size: 500
