@@ -751,3 +751,31 @@ SHA512: 53e3c3f755d032fd4a38b2fef4895f463a7e151ea24bca5210dcf1e4e4d29f34a90dae6f
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.0.4
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 908
+Filename: debs/com.bun.turbozalo_2.0.4_iphoneos-arm.deb
+Size: 364302
+MD5sum: 62373bc0f384bc91f8a062d63e24f009
+SHA1: 0f62f91718ea0dfa53b1daaedcc6f5eccc95150f
+SHA256: e106b2eec93676d746f327b872fd5df17ea516aa6e52c070d7e27b15eb69d580
+SHA512: 07bf6cd251377484db7da9e177182e04340d9ce36d096cec4ba7c3a0fb1002bc6538a373b4fa440a51c8f96b0c30cf4e81f4edf6b284d16785fbd27221c103ad
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). 2.0.4: sua chet cham khi noi WS (WS chay thread rieng) + xoa nhom gia cu sau fetch moi + bo duong ke ngang tren moi man danh sach. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
+Package: com.bun.turbozalo
+Version: 2.1.0
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 1020
+Filename: debs/com.bun.turbozalo_2.1.0_iphoneos-arm.deb
+Size: 413700
+MD5sum: c6c5e0c6a3c21ff1501618b4a5207f24
+SHA1: 2320ace9f4fa09d48b309cae472435ef72587748
+SHA256: ea4fca39aa51c7dc11e6f8d17bf2d2290fbcefecbaaa0a5533cb5c0aa39d7582
+SHA512: 7b65c7b27927c255f0dd6085df34f7021b13de328bdff497bad74ee2a3699034c27dfa7e2092ad6f752ff9bb274e803a58aca352f2110481182244f9e63125bc
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.0 spike S1 (tren nen 2.0.4: WS thread rieng + xoa nhom gia): bao hieu goi thoai + video (goi di do chuong that, goi den hien + tu choi duoc), CHUA co tieng/hinh. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
