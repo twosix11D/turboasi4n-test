@@ -835,3 +835,17 @@ SHA512: 9701159ef10b7e804b3ef442b182233f8de3c79e662a5acb7cecc3b6ba9c434fad7dd00e
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.4 (tren nen 2.1.3): sua crash sau khi WS noi duoc (log 6) — bo qua SIGPIPE toan cuc + SO_NOSIGPIPE + quiet shutdown (khong gui close_notify vao socket server da RST) + huy poll timer o lan chay run loop sau (khong huy trong chinh callback cua no); giu OpenSSL transport, xoay 7 wsUrls x 2 luot x 2 vong, watchdog 20s/lan thu, 2 bo header, close 3002 xoay ngay, boc double-envelope requestcall, pull offline 603/604, polling tam get-last-msgs cho tin den khi WS chet (KHONG cuu duoc bat may). Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.1.5
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 5148
+Filename: debs/com.bun.turbozalo_2.1.5_iphoneos-arm.deb
+Size: 2578796
+MD5sum: fbfd18d878b15ebf4ed60b2c27f79feb
+SHA1: 1e47fb688c7ce984bd69918dbf01912fa7caa1b4
+SHA256: 72ded58ece3585e7497364b15658d47625ada86f726ba08ce2beafec19162441
+SHA512: 75eea7e630a35b74f42b19382f182f2431e642fdb6f6e86d003d4979a57147ff442417e571cfb8801382b5e56790b15a4437f5850a6d21eb3f39e59ae03083b9
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.5 (tren nen 2.1.4): WS xoay lai ngay sang shard khac khi bi reset sau khi noi (log 7) + giu cuoc goi khi WS xoay; goi thoai ZRTC TRUC TIEP toi relay Zalo (Opus 16kHz + VoiceProcessingIO/AEC, khong qua may chu trung gian, khong ton tien thue may); xem video H.264 tu doi phuong (OpenH264 decode, da chung minh ~400 fps); avatar ban be trong khung chat. CHUA GUI DUOC HINH VIDEO DI (iPad chua encode duoc H.264 — dang do toc do encode bang probe rieng). Giu OpenSSL transport, xoay 7 wsUrls x 2 luot x 2 vong, watchdog 20s/lan thu, 2 bo header, boc double-envelope requestcall, pull offline 603/604, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
