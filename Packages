@@ -849,3 +849,17 @@ SHA512: 75eea7e630a35b74f42b19382f182f2431e642fdb6f6e86d003d4979a57147ff442417e5
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.5 (tren nen 2.1.4): WS xoay lai ngay sang shard khac khi bi reset sau khi noi (log 7) + giu cuoc goi khi WS xoay; goi thoai ZRTC TRUC TIEP toi relay Zalo (Opus 16kHz + VoiceProcessingIO/AEC, khong qua may chu trung gian, khong ton tien thue may); xem video H.264 tu doi phuong (OpenH264 decode, da chung minh ~400 fps); avatar ban be trong khung chat. CHUA GUI DUOC HINH VIDEO DI (iPad chua encode duoc H.264 — dang do toc do encode bang probe rieng). Giu OpenSSL transport, xoay 7 wsUrls x 2 luot x 2 vong, watchdog 20s/lan thu, 2 bo header, boc double-envelope requestcall, pull offline 603/604, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.1.6
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6108
+Filename: debs/com.bun.turbozalo_2.1.6_iphoneos-arm.deb
+Size: 3057520
+MD5sum: b4f965bd588fb65de19f0db8d39f4a1e
+SHA1: 176477907947e72564795c574f1dc04880979305
+SHA256: fadc5727a9b5152f1922280fd2215f00b3da6c1329adc662352d93b61a6bfd1d
+SHA512: aa0b7fd1e15cada59d40dea6f5791b1b36a86c852e13f2e718cff5001bcae36052c46ede09422fefbbb301a1625d0403806a5cba4752e084f3e17fba3f665dbf
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.6 (tren nen 2.1.5): WS thu them kieu handshake ctdozlite (header zpw_sek + cookie toi gian) + chi pull queue AUTHEN liet ke + echo close frame + giai ma encrypt=2 kieu zalos; ZRTC InitCall dung fromId/toId + uid32 kieu JS (log 8: relay tra -106 moi candidate); GUI VIDEO H.264 tu camera truoc (OpenH264 encode 320x240 ~10fps, probe dat 4.18 ms/khung); log avatar trong chat. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot x 3 vong, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
