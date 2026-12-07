@@ -863,3 +863,17 @@ SHA512: aa0b7fd1e15cada59d40dea6f5791b1b36a86c852e13f2e718cff5001bcae36052c46ede
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.6 (tren nen 2.1.5): WS thu them kieu handshake ctdozlite (header zpw_sek + cookie toi gian) + chi pull queue AUTHEN liet ke + echo close frame + giai ma encrypt=2 kieu zalos; ZRTC InitCall dung fromId/toId + uid32 kieu JS (log 8: relay tra -106 moi candidate); GUI VIDEO H.264 tu camera truoc (OpenH264 encode 320x240 ~10fps, probe dat 4.18 ms/khung); log avatar trong chat. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot x 3 vong, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.1.7
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6124
+Filename: debs/com.bun.turbozalo_2.1.7_iphoneos-arm.deb
+Size: 3063440
+MD5sum: 6e4d8be567394526ad250eb48b85bd17
+SHA1: bb8ed79cabbe1cff6b645c5386eaf5dfd07001a5
+SHA256: da41a3e6f6adc0c234cbbd5995ce0274fb881573eee462583df7963a4f9656d7
+SHA512: 690ff5c8a7c38ccef0407b3a62a339ef8ab00811f4c58d5e1b5292f2a145204826f39a96c126bc1a9c1c754f7d162d068fb3d38b3de03e0d9460250dc2f2fa90
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.7 (tren nen 2.1.6): GOI THOAI ON DINH la so 1 (log 9: thoai noi relay 2/2 nhung KHONG co answer nao ve — chi 1 ring_ring): KHONG pull 603/604 khi AUTHEN khong liet ke queue (nghi pham so 1 cho WS chet 0.3s — ctdozlite: pull queue worker khong so huu thi socket bi dong 3002) + xoay WS kieu ctdozlite (backoff 2s nhan doi toi da 30s, vong 3 chay ngay, dang co cuoc goi thi xoay mai) + KHONG BAO GIO dap cuoc goi da active/dang do chuong vi WS chet + ping 15s + RTCP Receiver Report audio + log media (RTP dau tien 2 chieu, thong ke 10s) + log day du metadata requestcall de phan biet video -106 do chinh sach server hay do goi. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
