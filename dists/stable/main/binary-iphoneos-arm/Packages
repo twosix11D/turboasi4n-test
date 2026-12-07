@@ -737,3 +737,17 @@ SHA512: cc5b46d626c24993931b690f30b719c93468d485f7426adec8a4dc559f231cc1633c5d82
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). Dung client khong chinh thuc (dua tren zca-js) — chi mot phien web cung luc, co nguy co khoa nick, nen test nick phu truoc. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.0.3
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 908
+Filename: debs/com.bun.turbozalo_2.0.3_iphoneos-arm.deb
+Size: 355734
+MD5sum: 00ca69a54446d3105648fbf0c85d5192
+SHA1: b77132e0ff90bb9cef357272331997b2e62eafe1
+SHA256: 8de386b23b6a2ac1b7ce70cd18e3dc889a99cfb4f191fce4b00ec8b62cdc3eb5
+SHA512: 53e3c3f755d032fd4a38b2fef4895f463a7e151ea24bca5210dcf1e4e4d29f34a90dae6f19c5f5466bb92fb8aad20708539cdc82cfe38645782b95b5f609fee1
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
