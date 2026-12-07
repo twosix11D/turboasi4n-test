@@ -779,3 +779,17 @@ SHA512: 7b65c7b27927c255f0dd6085df34f7021b13de328bdff497bad74ee2a3699034c27dfa7e
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.0 spike S1 (tren nen 2.0.4: WS thread rieng + xoa nhom gia): bao hieu goi thoai + video (goi di do chuong that, goi den hien + tu choi duoc), CHUA co tieng/hinh. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.1.1
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 1052
+Filename: debs/com.bun.turbozalo_2.1.1_iphoneos-arm.deb
+Size: 426156
+MD5sum: c588a9a608cbaee1add7d12295331ba9
+SHA1: 8091164db19b0d81df2506837bd7809bce5220d3
+SHA256: 87523b238dd37014bf2d29fdf98be6b7094eeedd4219d055d577e726db63e97e
+SHA512: 423fa9c94640d107d80b793fb18a3140d2326d741d352ae081100a732353dd89118a66075a7f0cc6672b82548ac055bf69a852cd32e826d23d8c80295b095a93
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.1 (tren nen S1 2.1.0): sua WS -9806 — request line co "/" (GET /?t=...), xoay het 7 wsUrls (shard) x 2 luot x 2 vong, watchdog 20s/lan thu, 2 bo header (day du/tien gian), close 3002 xoay ngay, boc double-envelope requestcall (sessId/servers), pull offline 603/604 sau khi noi, polling tam get-last-msgs cho tin den khi WS chet (KHONG cuu duoc bat may). Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
