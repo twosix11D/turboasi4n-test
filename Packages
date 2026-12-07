@@ -877,3 +877,17 @@ SHA512: 690ff5c8a7c38ccef0407b3a62a339ef8ab00811f4c58d5e1b5292f2a145204826f39a96
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.7 (tren nen 2.1.6): GOI THOAI ON DINH la so 1 (log 9: thoai noi relay 2/2 nhung KHONG co answer nao ve — chi 1 ring_ring): KHONG pull 603/604 khi AUTHEN khong liet ke queue (nghi pham so 1 cho WS chet 0.3s — ctdozlite: pull queue worker khong so huu thi socket bi dong 3002) + xoay WS kieu ctdozlite (backoff 2s nhan doi toi da 30s, vong 3 chay ngay, dang co cuoc goi thi xoay mai) + KHONG BAO GIO dap cuoc goi da active/dang do chuong vi WS chet + ping 15s + RTCP Receiver Report audio + log media (RTP dau tien 2 chieu, thong ke 10s) + log day du metadata requestcall de phan biet video -106 do chinh sach server hay do goi. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.1.8
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6140
+Filename: debs/com.bun.turbozalo_2.1.8_iphoneos-arm.deb
+Size: 3078228
+MD5sum: bea0f1360a80ff0bec3a96c90ec4d097
+SHA1: 7912a8e90421751cd9062418a9dcc90e5d22838e
+SHA256: aa0dd9619e331f2f85e9c0de850b2e0f0967f7944db6e149c5b3903203d93861
+SHA512: a62113486671070c5b306d6bff22e32714f14c3213b9de33eabbb3a2f61dbfde7e304e1f60374e19436c7777d1e0581045134853127a5110a95bb6430fb16dd7
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.8 (tren nen 2.1.7): MIC + TIENG NHAN chay that — log 10 chung minh WS o lai, answer ve 4/4, video noi duoc, nhung mic gui = 0 (AudioUnitRender loi -50) va nghe duoc vai giay roi im (jitter buffer ket + render loa sai khung): buffer mic/loa theo dung inNumberFrames + tich luy khung 20ms + resync jitter buffer + log khung da phat ra loa; end_call cua doi phuong gio ket thuc that; answer muon sau khi da ket thuc bi bo qua; InitCall -106 thu lai 1 lan voi relay khac; PLI xin keyframe dung SSRC video that; parse ctrl_qCmds dang object {cmd,subCmd} + doc them qCmds + kiem tra error_code AUTHEN + luu cursor pull + them PING_ACTIVE. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
