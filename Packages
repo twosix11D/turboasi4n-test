@@ -964,3 +964,18 @@ Name: TurboZalo
 
 SHA512: 383fc6fff565281c9b5280330dc680ba3a38fe4e3a3e81a46298370e597744a175d13e2fcb6de5ea1c91f6a20112515a2ea5362b04e5b0da35451229bb20a7fc
 
+Package: com.bun.turbozalo
+Version: 2.2.3
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6372
+Filename: debs/com.bun.turbozalo_2.2.3_iphoneos-arm.deb
+Size: 3148114
+MD5sum: 564ef71b89b849590ee0fca7a85bc66c
+SHA1: 4f542a87423aed330652efddd4b0927e745f043c
+SHA256: 3a6a0bd3b5a0ac678f0fbe54baa8f8edaa70af52182cc801149b0b340a6d0509
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.3 (tren nen 2.2.2): SUA BUG bam doan chat nao cung hien cung noi dung (video 19:29 08/12) — lich su cu (510/511) dinh tuyen theo reqId ve dung thread (khong gop theo doan vua mo nua) + dedup tin "Cuộc gọi" (msgId "0") + log CHAT sau khi render man chat (thread/ten/so tin/tin dau). Giu nguyen 2.2.2: video DI 360x640 @15fps/512k, REMB xin 1.5Mbps, aspect-fit, tim tin hieu goi den, xem truoc cuoc goi co chieu/loai/gio, ten nguoi gui tren bong. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
+SHA512: a136294ea4321ec301c82903de00594f54dd8eab930908dd2de2ad4b5d73e6feac6db81aaee6d7325204c1dcfa0a4788349eece8a99eef5e9ee395653c7973fe
+
