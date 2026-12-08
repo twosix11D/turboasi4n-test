@@ -1005,3 +1005,17 @@ Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nh
 Name: TurboZalo
 SHA512: 1315daf1071f01bb8c76390b94a8f5afd777d3a938bae30110746207c25bb67458bab425a2b9f9b00293da0ec466baffb76a5dccc2f740e475ad733a3d6498e4
 
+Package: com.bun.turbozalo
+Version: 2.2.6
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6488
+Filename: debs/com.bun.turbozalo_2.2.6_iphoneos-arm.deb
+Size: 3191892
+MD5sum: 82b1eec7a1d6e841c507f36061548a2b
+SHA1: 7164d179322b321b92f2d82eddd6e7904aea716f
+SHA256: 08586a42b5b2c413ce774569f886d1052392a6c6e59d71c40bb39d5497786fbe
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.6 (tren nen 2.2.5): (1) CONG TAC PHIEN KIEU PC type-23 (mac dinh TAT = type-30 cu) — BAT thi WS + lp_control dung zpw_type=23 de thu nhan loi moi goi den (log 16: type-30 nhan duoc cancel tuoi 0-1s nhung KHONG thay request); (2) XOA BO NHO DEM trong Cai dat (chi xoa avatar + media da tai, giu tin nhan + dang nhap). Giu nguyen 2.2.5: (1) VONG LP SONG QUA XOAY WS — vong lp_control song theo PHIEN (start -> stop/logout), xoay WS khong dung no nua (log 15: vong chet sau 2 poll vi stopOnWsThread giet lp, cuoc den test toi 71s sau); (2) PHASE B NOI LP VAO POPUP GOI DEN — request TUOI (<=120s, co params) tu lp_control hien popup 2.2.1, dedup (callId|act|tsSec) giua WS + lp (1 invite = 1 popup), event cu/trung/khong params bo qua; bam Nghe -> join relay ZRTC roi gui answer 402, Tu choi -> gui cancel; (3) DEM act_type khong phai voip moi poll. Giu nguyen 2.2.4: (1) SUA KHO TIN NHAN — moi tin mang threadId THAT (uidFrom/toid/grid), loc kho theo thread: sua file cu da nhiem + loc duong tin truc tiep + loc man chi tiet + sua kho luc mo app; (2) HUONG VIDEO GOI — dat videoOrientation cho camera (sua PiP + video DI xoay 90 do khi may de doc) + nut Xoay hinh cho video VE (peer khong gui metadata xoay); (3) CHAM DE AN GIAO DIEN man goi (cham vao video an/hien lop phu); (4) CHAN DOAN GOI DEN 2.2.4 — vong lp_control long-poll song song WS (da noi popup o 2.2.5). Giu nguyen 2.2.3: lich su cu (510/511) dinh tuyen theo reqId + dedup tin "Cuộc gọi" + log CHAT sau khi render. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+SHA512: d550bdd86b1c6855290f93bf86abf0ea34365993be4c397f54964c41d89a84376a5c4f5a1342ea4849ab59bc518beadf5b857c57c61e2ad104a228e382436ffb
+
