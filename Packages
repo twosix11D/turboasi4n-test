@@ -891,3 +891,17 @@ SHA512: a62113486671070c5b306d6bff22e32714f14c3213b9de33eabbb3a2f61dbfde7e304e1f
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.8 (tren nen 2.1.7): MIC + TIENG NHAN chay that — log 10 chung minh WS o lai, answer ve 4/4, video noi duoc, nhung mic gui = 0 (AudioUnitRender loi -50) va nghe duoc vai giay roi im (jitter buffer ket + render loa sai khung): buffer mic/loa theo dung inNumberFrames + tich luy khung 20ms + resync jitter buffer + log khung da phat ra loa; end_call cua doi phuong gio ket thuc that; answer muon sau khi da ket thuc bi bo qua; InitCall -106 thu lai 1 lan voi relay khac; PLI xin keyframe dung SSRC video that; parse ctrl_qCmds dang object {cmd,subCmd} + doc them qCmds + kiem tra error_code AUTHEN + luu cursor pull + them PING_ACTIVE. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.1.9
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6172
+Filename: debs/com.bun.turbozalo_2.1.9_iphoneos-arm.deb
+Size: 3091446
+MD5sum: ec6e33c817c33dd111d768cf9d466449
+SHA1: 7540e595f7f9f4cb44ce89732d382795d09eb0ba
+SHA256: fd4ad136cfcdcdd92dca674622edc619f0db0cfa268685d2616b93476f9be8da
+SHA512: 30b057fcc98cc9c6b1c79038d13023c0d27ce2fe57396e6a52f219f42a128b7f48393d497b38199aa4aa36cb038ddb4ecdab7984d31d904819d83b53a8c9b1cb
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.9 (tren nen 2.1.8): VIDEO 2 CHIEU + FULL MAN HINH + GOI DEN — log 11 chung minh mic chay, WS o lai, video gui 743 khung nhung ca hai chieu video deu den (ve 1696 goi/0 khung giai, di ben kia den thui): STAP-A/STAP-B decode + PLI SSRC that gan ngay khi bat media + FIR xen ke PLI + log chi tiet video ve (PT/NAL/DecodeFrame2) + IDR dinh ky 2s khi gui + log RTCP RR tu peer; man goi video doi phuong FULL MAN HINH aspect fill + PiP camera minh; goi den: fix SSL_write "bad write retry" (retry dung buf/len) + ghi WS loi thi teardown + noi lai + reset het trang thai goi khi ket thuc + chong tu choi cuoc den do activeCall cu + watchdog bam Nghe 10s; avatar danh sach Tin nhan/Danh ba vua khung dong. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
