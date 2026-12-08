@@ -935,3 +935,17 @@ Section: System
 Description: Turbo 1.0 — app thay Cydia cho iOS 6: 5 tab kieu Sileo (Noi bat / Goi / Nguon / Da cai / Cai dat), tim kiem goi, them/sua/xoa/refresh tung source, hang doi cai/go/nang cap qua apt-get, cai file .ipa tu bo nho, iPad split view, dark mode. Repo mac dinh: repo test cua Long, Telesphoreo, rpetri.ch. Chi chay tren may jailbreak iOS 6+.
 Name: Turbo
 
+Package: com.bun.turbozalo
+Version: 2.2.0
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6268
+Filename: debs/com.bun.turbozalo_2.2.0_iphoneos-arm.deb
+Size: 3109052
+MD5sum: 81e6c8c07cc5ef66d0caa12ab6aa2bab
+SHA1: d183de69a5fa62b067bb69f00ee304b19d78e013
+SHA256: 79d388f099426ecd59c2fd728da586d6f868401fce3bf7b5dda5937e617e4123
+SHA512: b1df803c6c6ae68b48a7ca94acb187157175903bdb9fa26f6c08e9e3e134c55bacc624314f2e0ba855e466cc7b90bddac3890282b75b33957df2ad0b87e1b49a
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.0 (tren nen 2.1.9): VIDEO 2 CHIEU THAT + GOI DEN HIEN DUOC — log 11 chung minh mic chay, WS o lai, video gui 743 khung nhung ca hai chieu video deu den (ve 1696 goi/0 khung giai, di ben kia den thui): STAP-A/STAP-B decode + PLI SSRC that gan ngay khi bat media + FIR xen ke PLI + log chi tiet video ve (PT/NAL/DecodeFrame2) + IDR dinh ky 2s khi gui + log RTCP RR tu peer; man goi video doi phuong FULL MAN HINH aspect fill + PiP camera minh; goi den: fix SSL_write "bad write retry" (retry dung buf/len) + ghi WS loi thi teardown + noi lai + reset het trang thai goi khi ket thuc + chong tu choi cuoc den do activeCall cu + watchdog bam Nghe 10s; avatar danh sach Tin nhan/Danh ba vua khung dong. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
