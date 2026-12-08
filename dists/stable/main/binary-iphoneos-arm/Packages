@@ -920,3 +920,18 @@ Section: System
 Description: Turbo 0.1 SPIKE 0 — app thay Cydia cho iOS 6 (ban thu nghiem, chua phai 1.0): doc Packages repo test vao SQLite + hien danh sach goi + helper setuid cai/go .deb bang dpkg. Chi chay tren may jailbreak iOS 6.
 Name: Turbo
 
+Package: com.bun.turbo
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 1776
+Filename: debs/com.bun.turbo_1.0_iphoneos-arm.deb
+Size: 1283496
+MD5sum: 465758760e3a9d5da954f06437256bfd
+SHA1: 44735f6a903bc836e6b31a459527f18638236e97
+SHA256: 2bff0c00d9f4c10e2db87fa665bfcca607f9847f05cca039a5ae82c35f6f1baf
+SHA512: 996311c61a3dacedc9d3481e25f4e27a72859d2fd8fec7eaa0536a549951d9ab342189180cf59c13696a2122b97150e96856bc372fd17c41c6dd254958a1fdc3
+Section: System
+Description: Turbo 1.0 — app thay Cydia cho iOS 6: 5 tab kieu Sileo (Noi bat / Goi / Nguon / Da cai / Cai dat), tim kiem goi, them/sua/xoa/refresh tung source, hang doi cai/go/nang cap qua apt-get, cai file .ipa tu bo nho, iPad split view, dark mode. Repo mac dinh: repo test cua Long, Telesphoreo, rpetri.ch. Chi chay tren may jailbreak iOS 6+.
+Name: Turbo
+
