@@ -905,3 +905,18 @@ SHA512: 30b057fcc98cc9c6b1c79038d13023c0d27ce2fe57396e6a52f219f42a128b7f48393d49
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.1.9 (tren nen 2.1.8): VIDEO 2 CHIEU + FULL MAN HINH + GOI DEN — log 11 chung minh mic chay, WS o lai, video gui 743 khung nhung ca hai chieu video deu den (ve 1696 goi/0 khung giai, di ben kia den thui): STAP-A/STAP-B decode + PLI SSRC that gan ngay khi bat media + FIR xen ke PLI + log chi tiet video ve (PT/NAL/DecodeFrame2) + IDR dinh ky 2s khi gui + log RTCP RR tu peer; man goi video doi phuong FULL MAN HINH aspect fill + PiP camera minh; goi den: fix SSL_write "bad write retry" (retry dung buf/len) + ghi WS loi thi teardown + noi lai + reset het trang thai goi khi ket thuc + chong tu choi cuoc den do activeCall cu + watchdog bam Nghe 10s; avatar danh sach Tin nhan/Danh ba vua khung dong. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbo
+Version: 0.1
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 132
+Filename: debs/com.bun.turbo_0.1_iphoneos-arm.deb
+Size: 23120
+MD5sum: e5c58d587bb8bb0ce4347de6980fec91
+SHA1: a60ae9d9a118c3bb3ccf50b172ebf6c2dbcc635d
+SHA256: 103268e41404fe488980b5a6c5826986b529121ff73b361479bb2f0ee8d74a7b
+SHA512: bbd2e72684c08016846ad63c57f909f316dfe2c027dc2c998d684be15abd1cfcf1ab8d9565813428d9f8ad35c8deaf9ec7ac5277633aa6483b846df9d5e449f7
+Section: System
+Description: Turbo 0.1 SPIKE 0 — app thay Cydia cho iOS 6 (ban thu nghiem, chua phai 1.0): doc Packages repo test vao SQLite + hien danh sach goi + helper setuid cai/go .deb bang dpkg. Chi chay tren may jailbreak iOS 6.
+Name: Turbo
+
