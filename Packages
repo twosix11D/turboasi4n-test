@@ -991,3 +991,17 @@ Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nh
 Name: TurboZalo
 SHA512: cd6b62ebfbd7868fd53c5b301a99327d5e529a612e45e173c381d2e8565eca75f4e2fc52ccf59385ad7bae4d6e6977e7a9ab13da816bbc510b76025805c6a2b4
 
+Package: com.bun.turbozalo
+Version: 2.2.5
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6456
+Filename: debs/com.bun.turbozalo_2.2.5_iphoneos-arm.deb
+Size: 3184298
+MD5sum: 591775340e6d81bfc99532d6d246d85d
+SHA1: f3e8b741fe839444b24edcb40cbc4b36cbd41754
+SHA256: 96d84408241a4e028a485633d7705be06670cb07171c13cb32f46e938a9e7ba4
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.5 (tren nen 2.2.4): (1) VONG LP SONG QUA XOAY WS — vong lp_control song theo PHIEN (start -> stop/logout), xoay WS khong dung no nua (log 15: vong chet sau 2 poll vi stopOnWsThread giet lp, cuoc den test toi 71s sau); (2) PHASE B NOI LP VAO POPUP GOI DEN — request TUOI (<=120s, co params) tu lp_control hien popup 2.2.1, dedup (callId|act|tsSec) giua WS + lp (1 invite = 1 popup), event cu/trung/khong params bo qua; bam Nghe -> join relay ZRTC roi gui answer 402, Tu choi -> gui cancel; (3) DEM act_type khong phai voip moi poll. Giu nguyen 2.2.4: (1) SUA KHO TIN NHAN — moi tin mang threadId THAT (uidFrom/toid/grid), loc kho theo thread: sua file cu da nhiem + loc duong tin truc tiep + loc man chi tiet + sua kho luc mo app; (2) HUONG VIDEO GOI — dat videoOrientation cho camera (sua PiP + video DI xoay 90 do khi may de doc) + nut Xoay hinh cho video VE (peer khong gui metadata xoay); (3) CHAM DE AN GIAO DIEN man goi (cham vao video an/hien lop phu); (4) CHAN DOAN GOI DEN 2.2.4 — vong lp_control long-poll song song WS (da noi popup o 2.2.5). Giu nguyen 2.2.3: lich su cu (510/511) dinh tuyen theo reqId + dedup tin "Cuộc gọi" + log CHAT sau khi render. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+SHA512: 1315daf1071f01bb8c76390b94a8f5afd777d3a938bae30110746207c25bb67458bab425a2b9f9b00293da0ec466baffb76a5dccc2f740e475ad733a3d6498e4
+
