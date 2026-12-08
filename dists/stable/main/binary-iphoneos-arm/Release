@@ -1,0 +1,27 @@
+Origin: TurboTV
+Label: TurboTV
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: TurboTV Cydia repository
+Date: Tue, 08 Dec 2026 22:10:16 UTC
+
+MD5Sum:
+ b514c0ee3ce7bba45056b653f1f5cf84 90740 dists/stable/main/binary-iphoneos-arm/Packages
+ 17b02afce2a4bd843f50d31f0946e82a 24824 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 2eee8aae72461f09a99fd697c3f32c80 23597 dists/stable/main/binary-iphoneos-arm/Packages.bz2
+ 753951d82f769747c4dc987e640101d6 21796 dists/stable/main/binary-iphoneos-arm/Packages.xz
+
+SHA1:
+ 18d4d6ca7a779ae6465598a7cab3c9afaa2278df 90740 dists/stable/main/binary-iphoneos-arm/Packages
+ 5aecf63ef2260be7bc5676b7bed0ff2f6cf85350 24824 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 8d92dd2480967ee5bc7c517e6de747281a04fa60 23597 dists/stable/main/binary-iphoneos-arm/Packages.bz2
+ 08b2dec7060dc9ef1116233609ee0c5ed4eeac90 21796 dists/stable/main/binary-iphoneos-arm/Packages.xz
+
+SHA256:
+ b27dbf55edb7941d988928eb2652f0ddcf84fa1138f987f4c557f901f84445e5 90740 dists/stable/main/binary-iphoneos-arm/Packages
+ ccd8d965acd43ae2f9cfe075854b59910b84b6582bbe916832f616540e79ace3 24824 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 83629a6c88e0e45537e4f6a20046c1d91aca146bfa4d79408d0d4daef7309106 23597 dists/stable/main/binary-iphoneos-arm/Packages.bz2
+ e79d7401fe57ab19649266bb56f0897eec454e042cb8e1714099a90f702bbc8c 21796 dists/stable/main/binary-iphoneos-arm/Packages.xz

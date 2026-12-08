@@ -1033,3 +1033,32 @@ Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nh
 Name: TurboZalo
 SHA512: e8004d08be2a5c68fe3690686ebee0c0eaad1f0bebf050fe9e57605128a4843fead701df862ba00cafa7909c1987f311ce91ad3f5262848cefbb51517e770ea5
 
+Package: com.bun.turbozalo
+Version: 2.2.8
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6504
+Filename: debs/com.bun.turbozalo_2.2.8_iphoneos-arm.deb
+Size: 3208860
+MD5sum: 3b162fc8326519d98a4ea509f9210f3a
+SHA1: 2bb650c18b2b03a6448036358e5dfbbfe38baad5
+SHA256: de780b3fc90538fbe5f4dab18ef5a4e9182151ddd94e11f75036a746f1b1a71d
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.8 (tren nen 2.2.7): GIAI MA AUTHEN de doc danh sach queue VoIP that (data AUTHEN la chuoi ma hoa, giai ma bang key roi moi doc ctrl_qCmds/qCmds — sua bug tu 2.1.8 doc data thang nhu dict nen luon rong, log 18: 25/25 "(khong co data)"). Giu nguyen 2.2.7: (1) MAN "CUOC GOI NHO" — cancel tuoi (LP/WS) hoac tin "Cuoc goi" cua server ve ma khong co cuoc dang mo thi hien man hinh goi nho (Goi lai / Dong, tu tat 30s, khong chuong) vi log 15/16/17 chung minh trong luc do chuong KHONG co tin hieu nao ve; (2) KIEU PHIEN 3 lua chon trong Cai dat (thay cong tac BAT/TAT 2.2.6): Chuan (30) / PC-23 / PC that (697) — PC that bat chuoc dung ban PC that (ctdozlite decode: zpw_ver=697 & zpw_type=30 + UA ZaloPC) de thu lay loi moi luc do chuong; mac dinh Chuan (30). Giu nguyen 2.2.5: (1) VONG LP SONG QUA XOAY WS — vong lp_control song theo PHIEN (start -> stop/logout), xoay WS khong dung no nua (log 15: vong chet sau 2 poll vi stopOnWsThread giet lp, cuoc den test toi 71s sau); (2) PHASE B NOI LP VAO POPUP GOI DEN — request TUOI (<=120s, co params) tu lp_control hien popup 2.2.1, dedup (callId|act|tsSec) giua WS + lp (1 invite = 1 popup), event cu/trung/khong params bo qua; bam Nghe -> join relay ZRTC roi gui answer 402, Tu choi -> gui cancel; (3) DEM act_type khong phai voip moi poll. Giu nguyen 2.2.4: (1) SUA KHO TIN NHAN — moi tin mang threadId THAT (uidFrom/toid/grid), loc kho theo thread: sua file cu da nhiem + loc duong tin truc tiep + loc man chi tiet + sua kho luc mo app; (2) HUONG VIDEO GOI — dat videoOrientation cho camera (sua PiP + video DI xoay 90 do khi may de doc) + nut Xoay hinh cho video VE (peer khong gui metadata xoay); (3) CHAM DE AN GIAO DIEN man goi (cham vao video an/hien lop phu); (4) CHAN DOAN GOI DEN 2.2.4 — vong lp_control long-poll song song WS (da noi popup o 2.2.5). Giu nguyen 2.2.3: lich su cu (510/511) dinh tuyen theo reqId + dedup tin "Cuộc gọi" + log CHAT sau khi render. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+SHA512: e38761f95fe1ab0d5398be6411dfa9b27d8216a9586f0e4149dd64c865e8829bce72c14a2dcb64c90feb7b8ca2a779fa9f28f0142b87fdd3b3fd9b81a03013ca
+
+Package: com.bun.turbo
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 2264
+Filename: debs/com.bun.turbo_1.1_iphoneos-arm.deb
+Size: 1556356
+MD5sum: 0a4698b86730215a153e6c7e9e488a6e
+SHA1: 09deb48b9abb412a5c41886676fbfa66e22ed058
+SHA256: 1b9aa823caed8b5f6032d2988f1e5b0882074302a4d05946a5131eefd0bb5370
+Section: System
+Description: Turbo 1.1 — app thay Cydia cho iOS 6: 5 tab kieu Sileo (Noi bat / Goi / Nguon / Da cai / Cai dat), tim kiem goi, them/sua/xoa/refresh tung source, hang doi cai/go/nang cap qua apt-get, cai file .ipa tu bo nho, iPad split view, dark mode. Repo mac dinh: repo test cua Long, Telesphoreo, rpetri.ch. Chi chay tren may jailbreak iOS 6+. 1.1 them: man Repair (dpkg --configure -a + don lock), parse finish: (respring/reboot sau cai), refresh bo qua neu Packages < 3 gio, verify hash Packages SHA256/SHA512 theo Release, depiction native JSON + legacy HTML, them nguon bang QR (ZBar), clipboard, import tu Cydia/Sileo/Zebra + file .list/.sources + export, parser da dong + field Tag:.
+Name: Turbo
+SHA512: f49b74456f044ac8260af05fbb522cc7f7e05b2ac99886d34572dd0324832d3205e77d4559c9d289053f4b99358bc59447fcde3e78165145ca2c145a392741f5
+
