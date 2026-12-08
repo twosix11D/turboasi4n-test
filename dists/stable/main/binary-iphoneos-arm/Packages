@@ -949,3 +949,18 @@ SHA512: b1df803c6c6ae68b48a7ca94acb187157175903bdb9fa26f6c08e9e3e134c55bacc62431
 Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.0 (tren nen 2.1.9): VIDEO 2 CHIEU THAT + GOI DEN HIEN DUOC — log 11 chung minh mic chay, WS o lai, video gui 743 khung nhung ca hai chieu video deu den (ve 1696 goi/0 khung giai, di ben kia den thui): STAP-A/STAP-B decode + PLI SSRC that gan ngay khi bat media + FIR xen ke PLI + log chi tiet video ve (PT/NAL/DecodeFrame2) + IDR dinh ky 2s khi gui + log RTCP RR tu peer; man goi video doi phuong FULL MAN HINH aspect fill + PiP camera minh; goi den: fix SSL_write "bad write retry" (retry dung buf/len) + ghi WS loi thi teardown + noi lai + reset het trang thai goi khi ket thuc + chong tu choi cuoc den do activeCall cu + watchdog bam Nghe 10s; avatar danh sach Tin nhan/Danh ba vua khung dong. Giu OpenSSL transport, xoay 7 wsUrls x 2 luot, watchdog 20s/lan thu, 3 bo header, boc double-envelope requestcall, polling tam get-last-msgs cho tin den khi WS chet. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
 Name: TurboZalo
 
+Package: com.bun.turbozalo
+Version: 2.2.1
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 6340
+Filename: debs/com.bun.turbozalo_2.2.1_iphoneos-arm.deb
+Size: 3130174
+MD5sum: a1c80daa55d6142564912d0b1df75f43
+SHA1: b723ec38adcfefe828dad7fdf2755c28b3a954e6
+SHA256: 12c078664bdce775dbd9e9580aa2cd15ad38caef7150fad1041cd132c3e172a4
+Description: Zalo cho iPhone/iPad cu (iOS 5 tro len) — dang nhap bang ma QR nhu Zalo PC/Web, dong bo tin nhan voi dien thoai, chat 1-1 va nhom, hien thi native (khong mo web). BAN TEST 2.2.1 (tren nen 2.2.0): FIX FULL 7 LOI — video VE giai duoc (rap luong Annex B tu FU-A: doi phuong cat luong Annex B thanh chunk ~1000 byte gan header FU-A, khong boc start code — code cu tai tao header type 0 nen decoder loi 16 tren 213/213 NAL); video DI 9:16 doc 270x480 (crop giua tu 640x480, SPS bao dung kich thuoc doc); nut Ket thuc can giua rong 240 (het thanh cam dai); PiP hinh minh = khung da crop 9:16 (bo preview layer den); goi den: log MOI goi control voip + popup tren cung (UIWindow tren alert) avatar + ten + Nghe/Tu choi + chuong, tu tat khi huy/het 45s (chi khi app dang mo — iOS 6 khong co CallKit); tab bar 5 icon rieng; danh sach chat hien TEN in dam + avatar that, bam dung threadId. Log turbozalo-log.txt tu dong gui len kho phoneme-logs tren GitHub (da cat secret: cookie/token) khi xuong nen/thoat/bam "Gui log ngay".
+Name: TurboZalo
+
+SHA512: 383fc6fff565281c9b5280330dc680ba3a38fe4e3a3e81a46298370e597744a175d13e2fcb6de5ea1c91f6a20112515a2ea5362b04e5b0da35451229bb20a7fc
+
