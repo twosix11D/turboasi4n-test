@@ -6,22 +6,22 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: TurboTV Cydia repository
-Date: Fri, 11 Dec 2026 22:33:28 UTC
+Date: Fri, 11 Dec 2026 22:55:10 UTC
 
 MD5Sum:
- c941fdf1d44d9c6913309a7012ebb13b 356248 dists/stable/main/binary-iphoneos-arm/Packages
- 6d6b781d51053adaca5e0c7cf497c01b 40988 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 3318996fa7bddd7487091392e2e372a4 41982 dists/stable/main/binary-iphoneos-arm/Packages.bz2
- 9ce2142cc649de59bc0786802d48931c 33576 dists/stable/main/binary-iphoneos-arm/Packages.xz
+ 18445fa9712b6a32092961fadacb3dcd 376561 dists/stable/main/binary-iphoneos-arm/Packages
+ fd0d4ca2316ee5a28ebd0dda251eae09 41501 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 59455115a32de6c7d2bb80e64f8236a5 42545 dists/stable/main/binary-iphoneos-arm/Packages.bz2
+ 27ff6838c21d8f017757a35db38ca017 33860 dists/stable/main/binary-iphoneos-arm/Packages.xz
 
 SHA1:
- 8a5414b275ff96657cefb6f1ff539396986e2e02 356248 dists/stable/main/binary-iphoneos-arm/Packages
- a400f278785723e479e34d83e4a7ab51ac2e37b5 40988 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 2b6e6faad05b19f35da71bda00b68aeec60d40eb 41982 dists/stable/main/binary-iphoneos-arm/Packages.bz2
- bbed18515e74aacc6c4e012add5db3c574269ded 33576 dists/stable/main/binary-iphoneos-arm/Packages.xz
+ afbbe63e50442b53a1ac00e02d828fb3c895575e 376561 dists/stable/main/binary-iphoneos-arm/Packages
+ 0f04c354c1a04aeba4db34f9d58e727c4de83177 41501 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 696ad8972bf3382ce79df66bcb1b96ccd1699202 42545 dists/stable/main/binary-iphoneos-arm/Packages.bz2
+ e0a32559ef2b0be1423cafdceee3766054dc02e3 33860 dists/stable/main/binary-iphoneos-arm/Packages.xz
 
 SHA256:
- 2bbecc166434effc40f140169bec215dec26a7dfcd080d715578d7f94029fb57 356248 dists/stable/main/binary-iphoneos-arm/Packages
- dfd1e85acf0959b4938e30f8ad4a5032f5ace40df495f08d66be669f9a029b12 40988 dists/stable/main/binary-iphoneos-arm/Packages.gz
- 86acf5323890904f374d5dcf4119908249b326db3c8b91f597459981e08cb8a4 41982 dists/stable/main/binary-iphoneos-arm/Packages.bz2
- cefa755f14f4dfa6c85fb81e4ad6df2a6f01343ed42591a97f08f203b9d6f516 33576 dists/stable/main/binary-iphoneos-arm/Packages.xz
+ cb85e180499c173831c3a9928381edd1366f6fc0f10587bec0cbf5dbc0daf436 376561 dists/stable/main/binary-iphoneos-arm/Packages
+ d2535f100b8f8c7c902969fbe458305836f15a97acc98f541da869a65c7a0c2a 41501 dists/stable/main/binary-iphoneos-arm/Packages.gz
+ 4fcbe775ba8cd7f9d4053c8f2e8a8b26ba78f1f66b2fea33ddd2fdff55e5e7d4 42545 dists/stable/main/binary-iphoneos-arm/Packages.bz2
+ 5d0640269de5535d832eae67eb7360b8a2c9167b8b104f983b37da4fe04c4dff 33860 dists/stable/main/binary-iphoneos-arm/Packages.xz
