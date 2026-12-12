@@ -1680,3 +1680,17 @@ Description: Zalegacy 2.3.40 — thiet ke lai UI: icon tab/nut glyph nen trong s
 Name: Zalegacy
 SHA512: 9ab4f97aeabb6f7689e21d6cb27124ddf69ef259cfa3f98a5b36fd81d252ce09bf95c43701a47b9504bf27a9669ad50ecb95cdbc77083085250ca658d6bdbb63
 
+Package: com.bun.turbozalo
+Version: 2.3.41
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8184
+Filename: debs/com.bun.turbozalo_2.3.41_iphoneos-arm.deb
+Size: 4059002
+MD5sum: ca51652dce5b549569800cbc4c738e3e
+SHA1: a213451fb6488ec50dcbc59767cfb6334bfca46d
+SHA256: 48123290e0b5db49e4fd2095992da6272d3c5ac557dd549f8b9d3ee16a04e73c
+Description: Zalegacy 2.3.41 — fix cai de het cho (preinst xoa file app cu trong bundle giai phong cho truoc unpack, giu dang nhap/du lieu ngoai bundle) + UI 2.3.40: icon tab/nut glyph nen trong suot that (het o vuong trang), thanh tren phang xanh, tab bar trang, avatar tron, cai dat gon bo muc chua-co, dang nhap gradient. Giu nhan tin + goi thoai/video duong 2.3.22, PT113, cai de giu dang nhap/du lieu. Zalo cho iPhone/iPad cu (iOS 5 tro len), dang nhap QR di dong/PC.
+Name: Zalegacy
+SHA512: 46d7f7eb7fb0fb339351f4b2c73e9dd0fd28e1b8fe421d580def54f8045630a3b9ae778d7bda1d2b3b1c608fb5b6d72ef0e58c12ed7e636679b2324b50b5dfc6
+
