@@ -1,30 +1,30 @@
-Origin: TurboTV
-Label: TurboTV
+Origin: Zalegacy
+Label: Zalegacy
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: TurboTV Cydia repository
-Date: Sat, 12 Dec 2026 14:45:30 UTC
+Description: Zalegacy Cydia repository
+Date: Sat, 12 Dec 2026 22:22:47 UTC
 
 MD5Sum:
- c785f90be32889cb7158e0b6542d8a85 552196 Packages
- e3cc3c45511a57c8ff11fb444be7fd19 48523 Packages.gz
- b6055287f30a2fa8660eeedad6d11f1c 48958 Packages.bz2
- 362aa2575abcdbce46d827eef6a15f50 37604 Packages.xz
+ 3d0a23f697fc3c0d7983c0b308da76e1 553080 Packages
+ 15781470a4d5afe4ecac2fef73fd301a 48900 Packages.gz
+ 9b867e3cf92f07791fbded533d2e2045 49257 Packages.bz2
+ cbc01b23335fc1280ef6cd31f3f96b7d 37908 Packages.xz
  6bdde0a6f5edfee1333acfda92db6dd3 27688 vietqr.png
 
 SHA1:
- 2a8b9932e2adc4449710dd1c4f55d3cc80620d20 552196 Packages
- 7111957039865c69c8aab3dd0ec432c46f0ef2a6 48523 Packages.gz
- d36d6e7a86ff8d674cda03f033f482e2119d0a70 48958 Packages.bz2
- 0571444455bd32de40776a62210f8884e439facb 37604 Packages.xz
+ c05a3c6b937a0a91af92f6cf2394e4e455f5aefe 553080 Packages
+ 252512d728f091e43d10402fa89cab3d79061bc2 48900 Packages.gz
+ 2dd725549330c7a014b80188bf012ddd63797221 49257 Packages.bz2
+ b76c1d6fe10974267354568cd89e58a4d5fc2239 37908 Packages.xz
  e3b533e7ede92eca27570ee07bffbd3b49eaaad9 27688 vietqr.png
 
 SHA256:
- b8bdff487dd2604a6f9df19e1963558d45436d24277d5a31fdbf4c5c397e9039 552196 Packages
- c467a7d6b071d06ecef8b9ab9a2209bd6d34bb61a79df68f1766a2bb7d5650d7 48523 Packages.gz
- ee3238b5f20a67fada8c31b254534d27c35d8683556a14e3257217c7a06fd7a6 48958 Packages.bz2
- afa51bfc33f76cb6c4c7a48045039e0305367103dce20a4c7035633ba107d1f6 37604 Packages.xz
+ 1b84ff87d07630c2f01401c524f513347f51f98306dd033d439a94bb573c47d5 553080 Packages
+ 5fde444db0ccd84cc09602c77adfd862ffc435b75eeea7e2552705c99d95fa0f 48900 Packages.gz
+ 0d1d59e29bac488dd0b858fd26d3f7cdb5ed98772450f1140d1a05ace282027f 49257 Packages.bz2
+ c14b33bf12215752282e39b6a9dbe555f1a7c5a75b9ff9a2c254935e6bb74b6a 37908 Packages.xz
  22fc6b0f49a3e45751d5d59544d1413577b5ff437f59127c2109e6b7cf03de67 27688 vietqr.png
