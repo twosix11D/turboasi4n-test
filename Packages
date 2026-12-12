@@ -1666,3 +1666,17 @@ Name: TurboTV
 Sileodepiction: https://twosix11d.github.io/turboasi4n/depiction.json
 SHA512: 1712fafbe0d5658b97f3891559ae63eac9cc57bc84f4b78ff3cff61a29a238e04f253a97572241cb56c23a7e67a5f155c280b26a5a41d2dc29dc5cb859710710
 
+Package: com.bun.turbozalo
+Version: 2.3.40
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8184
+Filename: debs/com.bun.turbozalo_2.3.40_iphoneos-arm.deb
+Size: 4058604
+MD5sum: fe6a1e1c839f3fe4d13f3af6420c80e0
+SHA1: b43555307b2a86b2923a954e31b916c52e4d07a9
+SHA256: 5e030b304f59ebd0b3a8d0e757e85a7f21242037e19ca49683ddcb88e8d2198e
+Description: Zalegacy 2.3.40 — thiet ke lai UI: icon tab/nut glyph nen trong suot that (het o vuong trang), thanh tren phang xanh, tab bar trang, avatar tron, cai dat gon bo muc chua-co, dang nhap gradient. Giu nhan tin + goi thoai/video duong 2.3.22, PT113, cai de giu dang nhap/du lieu. Zalo cho iPhone/iPad cu (iOS 5 tro len), dang nhap QR di dong/PC.
+Name: Zalegacy
+SHA512: 9ab4f97aeabb6f7689e21d6cb27124ddf69ef259cfa3f98a5b36fd81d252ce09bf95c43701a47b9504bf27a9669ad50ecb95cdbc77083085250ca658d6bdbb63
+
