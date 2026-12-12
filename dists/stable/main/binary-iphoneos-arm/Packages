@@ -1694,3 +1694,18 @@ Description: Zalegacy 2.3.41 — fix cai de het cho (preinst xoa file app cu tro
 Name: Zalegacy
 SHA512: 46d7f7eb7fb0fb339351f4b2c73e9dd0fd28e1b8fe421d580def54f8045630a3b9ae778d7bda1d2b3b1c608fb5b6d72ef0e58c12ed7e636679b2324b50b5dfc6
 
+Package: com.bun.turboj2me-a5
+Version: 1.3.2
+Architecture: iphoneos-arm
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.turboj2me-a5_1.3.2_iphoneos-arm.deb
+Size: 7483150
+MD5sum: 05874847837df41532d224eca3404984
+SHA1: c83f454f296a8c97c1960030a44f6825363b97b6
+SHA256: ead4972f8156e8096c4640c55e88f3c0f6d46bc62c40da941dddfc19c5157843
+Section: Test
+Description: Ban RIENG toi uu cho chip A5 (iPad mini 1 / iPhone 4S-class) — cai SONG SONG voi Turbo J2ME 1.2.10 (com.bun.phonemetest) tren cung mot may de so sanh, khong ghi de ban cu. Gia lap Java phoneME cho iOS 6 (chay game .jar nhap ngoai; 1.3.2: chan doan mang game online (NET-132) — log getsockopt that luc connect (rcvbuf/sndbuf/nodelay/keepalive/keepidle) + counter mang moi vao dong log 5s (send/flush/Java read/fill/flusher) + tong ket [NET-TONGKET] cuoi phien; KHONG doi hanh vi mang (buffer 64KB + dem doc 32KB + keepalive 60s + timeout 120s giu nguyen; KHONG tang SNDBUF/RCVBUF mu, KHONG flush bat dong bo — ca hai doi so do truoc moi quyet); 1.2.10: sua mang game — dem ghi + gop write (A1), SO_RCVBUF/SO_SNDBUF 64KB + dem doc 32KB (A2), keepalive 60s (A5), cache String.hashCode (P5), [SAMPLE] 256 byte; 1.2.9: chan doan chuyen sau len log — sampler 100 Hz top 10/5s ([SAMPLE], doan theo [SCENE] khi FPS tut manh — vao map), thao tac chan hien tai tung thread (blk= + [BLOCKED]), P95/P99 + 1% Low FPS, ten thread trong dong thread failed, truong arch trong format AOT v2 (v1 van nap duoc); 1.2.8: sua man den mini 2 — BGRA TexSubImage2D bi tu choi 0x0502 (LOG-128), presentFrame roi thich ung ve RGBA + swap khi upload BGRA loi (1 lan/phien app, sticky qua cac game); 1.2.7: cache AOT dong san DragonBoy trong bundle (chi cai khi SHA-256 jar khop + chua co .aot) + app tu up log len Vercel khi xuong nen/thoat/ve sanh (POST /api/phoneme-log, key moi 1.2.7, chi khi co mang, khong crash khi loi) + probe noi dung khung vao log (F1: checksum + pixel nonzero luc khung dau/moi 30s/ket phien) + kiem tra glGetError sau uploadTexture (F2, dem khung upload loi); KHONG revert hardening man den 1.2.6 (log 127 da minh oan); loi giu nguyen 1.2.6 (merge cache o flush + flush khi xuong nen + cong tac AOT + an giu xoa du lieu + chan doan cho=/top deopt) + sua nested-budget 1.2.1 + tweak present 1.2.4 + cong tac JIT).
+Name: Turbo J2ME A5
+SHA512: 2bc147f9d007ca4fc24bb9cb9a575b697d9c2c1589b6a40da1ef8e8f94cf6cb4392c8b731d0f5e89febbe19423ce663da077b4db40dd2ec54d2c49e7f953c05c
+
