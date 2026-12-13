@@ -1709,3 +1709,17 @@ Description: Ban RIENG toi uu cho chip A5 (iPad mini 1 / iPhone 4S-class) — ca
 Name: Turbo J2ME A5
 SHA512: 2bc147f9d007ca4fc24bb9cb9a575b697d9c2c1589b6a40da1ef8e8f94cf6cb4392c8b731d0f5e89febbe19423ce663da077b4db40dd2ec54d2c49e7f953c05c
 
+Package: com.bun.turbozalo
+Version: 2.3.42
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8184
+Filename: debs/com.bun.turbozalo_2.3.42_iphoneos-arm.deb
+Size: 4056288
+MD5sum: 19b329ccfd9e216175782decbaf3a7bc
+SHA1: 2686f2da1078186b8aecc7ec3d777fdf9096efd1
+SHA256: 181f3aaa5307c744fe4597260b714e1f189aa642b16b46219617ae26b7c8dda3
+Description: Zalegacy 2.3.42 — fix loan hoi thoai (lich su cu dinh tuyen theo threadId that cua tin, tin minh gui khong con hien o hoi thoai khac, kho cu tu loc sach), emoji moi khong con o vuong, icon goi thoai/video trang ro tren thanh xanh. Giu UI 2.3.40, nhan tin + goi thoai/video duong 2.3.22, PT113, cai de giu dang nhap/du lieu. Zalo cho iPhone/iPad cu (iOS 5 tro len), dang nhap QR di dong/PC.
+Name: Zalegacy
+SHA512: 64a9139aba995f2c7ab7bd18ae1e0f4f2dfa3807fbb68b7d756a46632f1bad542fb4ee93b311932d5ae6ea650636d0c954a033407a379030d39fcdfe131c7f57
+
