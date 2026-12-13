@@ -1723,3 +1723,17 @@ Description: Zalegacy 2.3.42 — fix loan hoi thoai (lich su cu dinh tuyen theo 
 Name: Zalegacy
 SHA512: 64a9139aba995f2c7ab7bd18ae1e0f4f2dfa3807fbb68b7d756a46632f1bad542fb4ee93b311932d5ae6ea650636d0c954a033407a379030d39fcdfe131c7f57
 
+Package: com.bun.turbozalo
+Version: 2.3.43
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8352
+Filename: debs/com.bun.turbozalo_2.3.43_iphoneos-arm.deb
+Size: 4193154
+MD5sum: 963f667c11c3250fd131a55d3beffa63
+SHA1: 4d375dd0f745a5b121941ecdae0b89109da5e282
+SHA256: ae9c7889033ce90e3ac89a164fc69c8e9c0205830bd83c1b1eb077b1018ca48e
+Description: Zalegacy 2.3.43 — sau cuoc goi thanh cong hien QR ung ho VietQR/PayPal, nut Da donate/De sau/Khong nhac nua, nho may da donate khong hien lai. Giu fix loan hoi thoai 2.3.42, UI 2.3.40, nhan tin + goi thoai/video duong 2.3.22, cai de giu dang nhap/du lieu. Zalo cho iPhone/iPad cu (iOS 5 tro len), dang nhap QR di dong/PC.
+Name: Zalegacy
+SHA512: 4235ffb7fe0406530166564ea398d5821ba5dd2755c0c2ae01d4e8df5c012291f010fa6f36bbbb7dfef5bbad50bb9a3170e385f8e77ee34d9e36d4224e67f97d
+
