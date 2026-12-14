@@ -6,22 +6,25 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Zalegacy Cydia repository
-Date: Sun, 13 Dec 2026 23:10:01 UTC
+Date: Mon, 14 Dec 2026 03:04:39 UTC
 
 MD5Sum:
- 98905c951ac0bf289b5ce8eb3b598bdd 571158 dists/stable/main/binary-iphoneos-arm/Packages
- cddaae0009ef6f1d421836e33d723f16 52218 dists/stable/main/binary-iphoneos-arm/Packages.gz
- dc831b7185ce35d61d1eb8d7d0476fbb 51466 dists/stable/main/binary-iphoneos-arm/Packages.bz2
- 0f658245b00f256ff3e274613293a504 39856 dists/stable/main/binary-iphoneos-arm/Packages.xz
+ 28b77d0cc13d1867789aa9fc1d11016e 571825 Packages
+ 573d44f269685f93f6ebc7ae087c281d 52451 Packages.gz
+ bb51adda26e0fa562bd9595ec7ff6ba6 51631 Packages.bz2
+ 140ad43f48b11328aadff43b8ca8ce8a 40052 Packages.xz
+ 6bdde0a6f5edfee1333acfda92db6dd3 27688 vietqr.png
 
 SHA1:
- 454cf111f98cbb7c399d1432c8e83dc06f458414 571158 dists/stable/main/binary-iphoneos-arm/Packages
- 54f467ad2e9815d2696f8439235c0217d70cdf3e 52218 dists/stable/main/binary-iphoneos-arm/Packages.gz
- a8bf4e670241d6ad6b675d60fa0da2f000c0d611 51466 dists/stable/main/binary-iphoneos-arm/Packages.bz2
- 19680581b1d74b63f0270d3295868ff45b8b108a 39856 dists/stable/main/binary-iphoneos-arm/Packages.xz
+ bece7e6147a56b9a75e11a8c97881e31375d2bc8 571825 Packages
+ 49853f87f55edb5695b9bb2c53f352308c0b13ad 52451 Packages.gz
+ e9610729dabdfbb7bf4d59897b77b0a2fa16662a 51631 Packages.bz2
+ 223775c4517edd0eead90dde3c11badccf342f9e 40052 Packages.xz
+ e3b533e7ede92eca27570ee07bffbd3b49eaaad9 27688 vietqr.png
 
 SHA256:
- 67986efc19a72fe8d96724bfa12c22a73d3d31cfb7fa5246cbe452384dde629b 571158 dists/stable/main/binary-iphoneos-arm/Packages
- 2ea3608238600c801350d607ca83d4b049bac1ab6d7b94fd7c67d91628306d7c 52218 dists/stable/main/binary-iphoneos-arm/Packages.gz
- a6a0a6b248cb04350671d4aeb8c63a37db6f3d3dd4f46096c949360a55308e9b 51466 dists/stable/main/binary-iphoneos-arm/Packages.bz2
- 4714275b1a8e15f7b547383e6fa37c68714c476c2b029723ba373edf736dc335 39856 dists/stable/main/binary-iphoneos-arm/Packages.xz
+ bde70026e33629f3e926fd69d24a4c0e1d04e62690c4fd1f13c99b676c9a80f1 571825 Packages
+ 2b356920f727cacd9f1015fe608e6c268b04435a8c9e25f702aa6eb603e01baa 52451 Packages.gz
+ a3a7797f4c8773e4fe577482d56cb850cc6828450c28ddb7f0338008d57b033a 51631 Packages.bz2
+ dbbabf7e21f50dcb3ac01dab58a006629cb9776b1657fa62af283de5409542a9 40052 Packages.xz
+ 22fc6b0f49a3e45751d5d59544d1413577b5ff437f59127c2109e6b7cf03de67 27688 vietqr.png
