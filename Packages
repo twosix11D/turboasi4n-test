@@ -1785,3 +1785,17 @@ Description: Zalegacy 2.3.46 — Update tính năng, fix lỗi. Zalo cho iPhone/
 Name: Zalegacy
 SHA512: 0aef1fd5d5ff91ffc08a8d577bb5d74fabd67c5ef5b24d36f8626095df08b55429ea5efedced14baf540974c45213fd06e8501d0f1f1698a715e3f3a28c69a79
 
+Package: com.bun.turbozalo
+Version: 2.3.47
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8352
+Filename: debs/com.bun.turbozalo_2.3.47_iphoneos-arm.deb
+Size: 4201480
+MD5sum: e22ae4b0dc08bf2b8a3c60e8a0e32236
+SHA1: 9ac3b02b4667fec370888c7fb26d1b67fe5b9f16
+SHA256: c31fb4cdcc8b8494382d8537973765f825501df94efa15879e4df201fac3e92a
+Description: Zalegacy 2.3.47 — Update tính năng, fix lỗi. Zalo cho iPhone/iPad cũ (iOS 5 trở lên), đăng nhập QR di động/PC, nhắn tin + gọi thoại/video.
+Name: Zalegacy
+SHA512: c97a1682ed1724674f94b815ec0ff75630b41099f134591e2a681de49a353a77f290de2d3422f67af54727bf763c7a98b4d4d4f300fa3df0aca690a6564a9b45
+
