@@ -1831,3 +1831,18 @@ Description: Ban RIENG toi uu cho chip A5 (iPad mini 1 / iPhone 4S-class), cai s
 Name: Turbo J2ME A5
 SHA512: 28abff5ac40f5e109aafe9d818c907ece3d950981a487356f914755ca259a9ec617225d3a4ab0c8e7fc5c46da33f59a5bae8d6538953c831d8e9a25f3c604e87
 
+Package: com.bun.turboj2me-a5
+Version: 1.3.7
+Architecture: iphoneos-arm
+Maintainer: Bun
+Depends: firmware (>= 6.0)
+Filename: debs/com.bun.turboj2me-a5_1.3.7_iphoneos-arm.deb
+Size: 3865398
+MD5sum: d40f8bd19d0084c606a59211852a8383
+SHA1: 2290cce8a164b572233f8cc612a3d0b5c7951e9c
+SHA256: c6935fb037c27f2f77ffda64b6cadd105ec76db6407aaa297363ced58848723e
+Section: Games
+Description: Turbo J2ME for A5 armv7. Improved sprite rendering, PNG loading and frame delivery.
+Name: Turbo J2ME A5
+SHA512: 2d3539048abc7e1d29fff35c4d275eb9e52440f362ad714746d64b2e505129d7dfe8cc5e9abd57dfda23c3040e89c8862c565f234389f8819bd224ac3cf26b86
+
