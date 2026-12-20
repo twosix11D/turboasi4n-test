@@ -1846,3 +1846,16 @@ Description: Turbo J2ME for A5 armv7. Improved sprite rendering, PNG loading and
 Name: Turbo J2ME A5
 SHA512: 2d3539048abc7e1d29fff35c4d275eb9e52440f362ad714746d64b2e505129d7dfe8cc5e9abd57dfda23c3040e89c8862c565f234389f8819bd224ac3cf26b86
 
+Package: com.bun.turbozalo
+Version: 2.3.48
+Architecture: iphoneos-arm
+Maintainer: Bun
+Installed-Size: 8352
+Filename: debs/com.bun.turbozalo_2.3.48_iphoneos-arm.deb
+Size: 4203636
+MD5sum: e9b537b081a59b219c4607154ad13f7b
+SHA1: 9ac3b02b4667fec370888c7fb26d1b67fe5b9f16
+SHA256: b4696064cebd25ea498241ec1920afdbaf9cf660eca1e745f5d9ddffb6deb1e7
+Description: Zalegacy 2.3.48 — Update tính năng, fix lỗi. Zalo cho iPhone/iPad cũ (iOS 5 trở lên), đăng nhập QR di động/PC, nhắn tin + gọi thoại/video.
+Name: Zalegacy
+SHA512: 46b8ee21924956275320c1bb71dd357ce74b696f092d936199b94dee7d1d2298bc28de14e2225d96ebdee0e7688d865e80207837352114b8a6ba4c0c7d0846b6
