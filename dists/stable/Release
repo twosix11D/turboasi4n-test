@@ -9,19 +9,19 @@ Description: Zalegacy Cydia repository
 Date: Mon, 14 Dec 2026 14:12:33 UTC
 
 MD5Sum:
- 2e3a877c75964a04967e6d5650a03114 576481 main/binary-iphoneos-arm/Packages
- 853ace5b586b81ec35a79abd41e2b666 52855 main/binary-iphoneos-arm/Packages.gz
- a2c992dfe2a065f93102c813ee5875eb 51977 main/binary-iphoneos-arm/Packages.bz2
- 2bb886e295bf6df3a75d151df0b6938d 40376 main/binary-iphoneos-arm/Packages.xz
+ 0eb1015efabc2c9482df796468d2af47 578544 main/binary-iphoneos-arm/Packages
+ bedc2531f26415bc932458c0bdb7499c 53655 main/binary-iphoneos-arm/Packages.gz
+ c41418a996d140d3064b62f63a6e4502 52624 main/binary-iphoneos-arm/Packages.bz2
+ 307e53880a3afac94c9455b3daed49be 40952 main/binary-iphoneos-arm/Packages.xz
 
 SHA1:
- 2601842e3d0e60a2cf6f90ef23680d87daa82ba3 576481 main/binary-iphoneos-arm/Packages
- 29855bb4be54c73a03a7d4efe5cf8fc354cbe569 52855 main/binary-iphoneos-arm/Packages.gz
- 9a82fefe24612fa72ec73303a94655cc1912ed47 51977 main/binary-iphoneos-arm/Packages.bz2
- a3ee2cb872aec4e48669495c9bb10c8422ebb8f5 40376 main/binary-iphoneos-arm/Packages.xz
+ 3d6a940cf12ac680aefd04290b2996df6aed2b7da53e9636eb4d0cdb31e0ee0390b43901b2929a4e9e2564b9abf0090959246cf012b7e6aace461a3e2fd50604 578544 main/binary-iphoneos-arm/Packages
+ c41506ad857f37ad2f4d79a36aec46bde5363157b7ac48affea8e552f4b2ea8440183c359fc5c47d8490e26e4d3b264ae3be09b68b72091f1608dfee19b84b11 53655 main/binary-iphoneos-arm/Packages.gz
+ 08befc60d7fb2783e4ab8041a350f724d519bd0c6a4e694d5dfa8e0dd7daf930b376b20129ba96eeb5cfd810f39b5fc715abc8aec4551d09571cc282954760ac 52624 main/binary-iphoneos-arm/Packages.bz2
+ 04fc97e14bcdb4eb1bf2d8e0d0e18608469ce61c654ae9badfd20c23db15637e407c09c3ad224616736cf4faccdde0493a3f50a9eb6b5105227b0fe7465dbaac 40952 main/binary-iphoneos-arm/Packages.xz
 
 SHA256:
- e6cf8b315ef3a06481147573837f5585220c8bed1205a7fa466b9cd976f714f8 576481 main/binary-iphoneos-arm/Packages
- 56dac42d2d0c48733afca450af034a977d3d9f58dbd9be11e2cd657e00ed736d 52855 main/binary-iphoneos-arm/Packages.gz
- bcbb80044f9088276535e054a39438676b84fecb84bcd4fed366e9dad46ea319 51977 main/binary-iphoneos-arm/Packages.bz2
- bf04a76bf87ac097a540baa19dc6517fd45d156330f1a41402a92c54c1dd3cb7 40376 main/binary-iphoneos-arm/Packages.xz
+ 28aa028b2413648622bcdeb14c2ca68848a921037398b5a9285727c5c04cc99c 578544 main/binary-iphoneos-arm/Packages
+ 9b2ee3bf87b004ccd17a14ac33aec366e13f84428b8a25888b23579a8c3a20b3 53655 main/binary-iphoneos-arm/Packages.gz
+ f49a8dc3dee614fe4a594143b27c3eda3fc04bc2a2ec58670aa94e83af93aa9c 52624 main/binary-iphoneos-arm/Packages.bz2
+ 60238ec734bf8d0b5d58ce7576e5140300207bb904e54cc60d6a441fe3ac84ac 40952 main/binary-iphoneos-arm/Packages.xz
